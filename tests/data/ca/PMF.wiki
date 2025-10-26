@@ -1,0 +1,24 @@
+== {{-ca-}} ==
+{{ca-pron|or=/ˌpeˈe.məˌe.fə/|occ=/ˌpeˈe.maˌe.fa/|rima=}}
+
+=== Sigles ===
+{{entrada|ca|sigles|g=f}}
+
+# [[preguntes|Preguntes]] [[més|Més]] [[freqüents|Freqüents]].
+
+{{-trad-}}
+{{inici}}
+* {{en}} : {{trad|en|FAQ}}
+* {{es}} : {{trad|es|PMF|f}}
+{{mig}}
+* {{fi}} : {{trad|fi|UKK}}
+* {{fr}} : {{trad|fr|FAQ|f}}
+{{final}}
+
+== {{-es-}} ==
+{{es-pron|/ˌpeˈe.meˌe.fe/}}
+
+=== Sigles ===
+{{entrada|es|sigles|g=f}}
+
+# [[preguntas|Preguntas]] [[más|Más]] [[frecuentes|Frecuentes]], és a dir, {{e|ca|PMF}}.

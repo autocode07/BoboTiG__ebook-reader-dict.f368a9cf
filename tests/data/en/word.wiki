@@ -1,0 +1,1091 @@
+{{also|Word|worð}}
+==English==
+
+===Alternative forms===
+* {{alter|en|vurd||Bermuda}}
+* {{alter|en|worde||obsolete}}
+
+===Pronunciation===
+* {{a|RP}} {{IPA|en|/wɜːd/}}
+* {{a|GA}} {{enPR|wûrd}}, {{IPA|en|/wɝd/}}
+* {{audio|en|en-us-word.ogg|Audio (US)}}
+* {{rhymes|en|ɜː(ɹ)d|s=1}}
+* {{homophones|en|whirred}} {{qualifier|accents with the wine-whine merger}}
+
+===Etymology 1===
+[[File:About- General sign.ogv|thumb| The word ''about'' signed in [[American Sign Language]].]]
+{{root|en|ine-pro|*werh₁-|*dʰeh₁-}}
+From {{inh|en|enm|word}}, from {{inh|en|ang|word}}, from {{inh|en|gmw-pro|*word}}, from {{inh|en|gem-pro|*wurdą}}, from {{inh|en|ine-pro|*werdʰh₁om|*wr̥dʰh₁om}}. {{doublet|en|verb|verve}}; further related to {{m|en|vrata}}.
+
+====Noun====
+{{en-noun|~}}
+
+# {{senseid|en|Q8171|tag=p}} The smallest unit of language that has a particular meaning and can be expressed by itself; the smallest [[discrete]], [[meaningful]] unit of language. {{qualifier|contrast ''[[morpheme]]''.}}
+#* {{quote-book|en|year=1897|author=Ouida|chapter=The New Woman|title=An Altruist and Four Essays|page=239|passage=But every '''word''', whether written or spoken, which urges the woman to antagonism against the man, every '''word''' which is written or spoken to try and make of her a hybrid, self-contained opponent of men, makes a rift in the lute to which the world looks for its sweetest music.}}
+#* {{quote-book|en|year=1986|author=David Barrat|title=Media Sociology|isbn=041505110X|page=112|passage=The '''word''', whether written or spoken, does not look like or sound like its meaning — it does not resemble its signified. We only connect the two because we have learnt the code — language. Without such knowledge, 'Maggie' would just be a meaningless pattern of shapes or sounds.}}
+#* {{quote-book|en|year=2009|author=Jack Fitzgerald|title=Viva La Evolucin|isbn=055719833X|page=233|passage=Brian and Abby signed the '''word''' ''clothing'', in which the thumbs brush down the chest as though something is hanging there. They both spoke the '''word''' ''clothing''. Brian then signed the '''word''' for ''change'', {{...}}}}
+#* {{quote-journal|en|date=2013-06-14|author=[http://www.guardian.co.uk/profile/sam-leith Sam Leith]|volume=189|issue=1|page=37|magazine={{w|The Guardian Weekly}}|title=[http://www.guardian.co.uk/books/2013/may/23/holy-shit-history-swearing-mohr Where the profound meets the profane]|passage=Swearing doesn't just mean what we now understand by "dirty words". It is entwined, in social and linguistic history, with the other sort of swearing: vows and oaths. Consider for a moment the origins of almost any '''word''' we have for bad language – "profanity", "curses", "oaths" and "swearing" itself.}}
+## The smallest discrete unit of spoken language with a particular meaning, composed of one or more [[phoneme]]s and one or more [[morpheme]]s
+##* {{quote-journal|en|year=1894|author=Alex. R. Mackwen|title=The Samaritan Passover|magazine=Littell's Living Age|issue=6|volume=1|passage=Then all was silent save the voice of the high priest, whose '''words''' grew louder and louder, {{...}}}}
+##* {{RQ:Churchill Celebrity|chapter=4|passage=Mr. Cooke at once began a tirade against the residents of Asquith for permitting a sandy and generally disgraceful condition of the roads. So roundly did he vituperate the inn management in particular, and with such a loud flow of '''words''', that I trembled lest he should be heard on the veranda.}}
+##* '''2006 Feb. 17''', Graham Linehan, ''[http://en.wikipedia.org/wiki/The_IT_Crowd The IT Crowd]'', Season 1, Episode 4:
+##*: I can't believe you want me back.<br>You've got Jen to thank for that. Her '''words''' the other day moved me deeply. Very deeply indeed.<br>Really? What did she say.<br>Like I remember! Point is it's the effect of her '''words''' that's important.
+## The smallest discrete unit of written language with a particular meaning, composed of one or more [[letter]]s or [[symbol]]s and one or more [[morpheme]]s
+##* {{RQ:Shakespeare Hamlet|2|2|text=Polonius: What do you read, my lord?<br>Hamlet: '''Words''', '''words''', '''words'''.}}
+##* {{quote-book|en|year=2003|author=Jan Furman|title=Toni Morrison's Song of Solomon: A Casebook|isbn=0195146352|page=194|passage=The name was a confused gift of love from her father, who could not read the '''word''' but picked it out of the Bible for its visual shape, {{...}}}}
+##* {{quote-book|en|year=2009|author=Stanislas Dehaene|title=Reading in the Brain: The New Science of How We Read|isbn=1101152400|passage=Well-meaning academics even introduced spelling absurdities such as the “s” in the '''word''' “island,” a misguided Renaissance attempt to restore the etymology of the [unrelated] Latin word ''insula''.}}
+## A discrete, meaningful unit of language approved by an [[authority]] or [[native speaker]] (''compare [[non-word]]'').
+##* {{quote-book|en|year=1896|author={{w|Israel Zangwill}}|title=Without Prejudice|page=21|passage=“Ain’t! How often am I to tell you ain’t ain’t a '''word'''?”}}
+##* {{quote-book|en|year=1999|author=Linda Greenlaw|title=The Hungry Ocean|publisher=Hyperion|page=11|passage=''Fisherwoman'' isn’t even a '''word'''. It’s not in the dictionary.}}
+# Something like such a unit of language:
+## A [[sequence]] of [[letters]], characters, or [[sound]]s, considered as a [[discrete]] [[entity]], though it does not necessarily belong to a language or have a meaning
+##* {{quote-book|en|year=1974|title=Thinking Goes to School: Piaget's Theory in Practice|isbn=0199839077|page=183|passage=In still another variation, the nonsense '''word''' is presented and the teacher asks, "What sound was in the beginning of the word?" "In the middle?" and so on. The child should always respond with the phoneme; he should not use letter labels.}}
+##* {{quote-book|en|year=2003|title=How To Do Everything with Your Tablet PC|isbn=0072227710|page=278|passage=I wrote a nonsense '''word''', "umbalooie," in the Input Panel's Writing Pad. Input Panel converted it to "cembalos" and displayed it in the Text Preview pane.}}
+##* {{quote-book|en|year=2006|title=Scribal Habits and Theological Influences in the Apocalypse|isbn=3161491122|page=141|passage=Here the scribe has dropped the με from καθημενος, thereby creating the nonsense word καθηνος.}}
+##* {{quote-book|en|year=2013|title=The Cognitive Neuropsychology of Language|isbn=1317859979|page=91|passage=If M. V. has sustained impairment to a phonological output process common to reading and repetition, we might anticipate that her mispronunciations will partially reflect the underlying phonemic form of the nonsense '''word'''.}}
+## {{lb|en|telegraphy}} A unit of [[text]] equivalent to five [[character]]s and one [[space]]. {{defdate|from 19th c.}}
+## {{senseid|en|Q625642}} {{lb|en|computing}} A fixed-size group of [[bit]]s handled as a unit by a machine and which can be stored in or retrieved from a typical [[register]] (so that it has the same size as such a register). {{defdate|from 20th c.}}
+##* {{quote-book|en|year=1997|author=John L. Hennessy|coauthors=David A. Patterson|title=Computer Organization and Design|section=&sect;3.3|url=|page=109|text=The size of a register in the MIPS architecture is 32 bits; groups of 32 bits occur so frequently that they are given the name <b>''word''</b> in the MIPS architecture.|publisher=Morgan Kaufmann Publishers, Inc.|location=San Francisco, California|edition=2nd}}
+## {{lb|en|computer science}} A [[finite]] [[string]] that is [[not]] a [[command]] or [[operator]]. {{defdate|from 20th or 21st c.}}
+## {{lb|en|group theory}} A [[group]] [[element]], expressed as a [[product]] of group elements.
+# The fact or act of [[speaking]], as opposed to taking [[action]]. {{defdate|from 9th c}}.
+#* {{quote-book|en|year=1811|author={{w|Jane Austen}}|title={{w|Sense and Sensibility}}|passage={{...}} she believed them still so very much attached to each other, that they could not be too sedulously divided in '''word''' and deed on every occasion.}}
+#* {{quote-journal|en|date=8 September 2004|author=Richard Williams|work=The Guardian|passage=As they fell apart against Austria, England badly needed someone capable of leading by '''word''' and example.}}
+# {{lb|en|now|rare|_|outside certain phrases}} Something that someone said; a [[comment]], [[utterance]]; [[speech]]. {{defdate|from 10th c.}}
+#* {{RQ:KJV|Matthew|XXVI|75|text=And Peter remembered the '''word''' of Jesus, which said unto him, Before the cock crow, thou shalt deny me thrice.}}
+#* {{quote-book|en|year=1847|author={{w|Alfred, Lord Tennyson|Alfred Tennyson}}|title={{w|The Princess (Tennyson poem)|The Princess}}|passage=She said; but at the happy '''word''' "he lives", / My father stooped, re-fathered, o'er my wound.}}
+#* {{quote-book|en|year=1853|author={{w|Charles Dickens}}|title={{w|Bleak House}}|passage=There is only one other point on which I offer a '''word''' of remark.}}
+#* {{quote-journal|en|date=April 1 1945|author=Sebastian Haffner|work=The Observer|passage="The Kaiser laid down his arms at a quarter to twelve. In me, however, they have an opponent who ceases fighting only at five minutes past twelve," said Hitler some time ago. He has never spoken a truer '''word'''.}}
+#* {{quote-book|en|year=2011|author={{w|David Bellos}}|title=Is That a Fish in Your Ear?|publisher=Penguin_year_published=2012|page=126|passage=Despite appearances to the contrary [...] dragomans stuck rigidly to their brief, which was not to translate the Sultan's words, but his '''word'''.}}
+#* {{quote-book|en|year=2011|author=John Lehew (senior)|title=The Encouragement of Peter|isbn=1615074708|page=108|passage=In what sense is God's Word living? No other '''word''', whether written or spoken, has the power that the Bible has to change lives.}}
+# {{lb|en|obsolete|_|outside certain phrases}} A [[watchword]] or rallying cry, a verbal signal (even when consisting of multiple words).
+#* {{quote-book|en|year=1592|author=William Shakespeare|title={{w|Richard III (play)|Richard III}}|passage=Our ancient '''word''' of courage, fair Saint George, inspire us with the spleen of fiery dragons!}}
+#* {{quote-book|en|year=c. 1623|year_published=1647|author=John Fletcher and William Rowley|title={{w|The Maid in the Mill}}|edition_plain=published in the first Beaumont and Fletcher folio)|section=scene 3|passage=I have the '''word''' : sentinel, do thou stand; {{...}}}}
+#: {{ux|en|[[mum's the word|mum's the '''word''']]}}
+# {{lb|en|obsolete}} A [[proverb]] or [[motto]].
+#* {{quote-book|en|year=1499|author={{w|John Skelton}}|title=The Bowge of Court|passage=Among all other was wrytten in her trone / In golde letters, this '''worde''', whiche I dyde rede: / ''Garder le fortune que est [[mal|mauelz]] et [[bon|bone]]''.<!--[Prepare for good and ill fortune alike.]-->}}
+#* {{quote-book|en|year=1599|author=Ben Jonson|title={{w|Every Man out of His Humour}}|passage=Let the '''word''' be 'Not without mustard'. Your crest is very rare, sir.}}
+#* {{quote-book|en|year=1646|author={{w|Joseph Hall (bishop)|Joseph Hall}}|title=The Balm of Gilead|passage=The old '''word''' is, 'What the eye views not, the heart rues not.'}}
+# {{senseid|en|news, tidings}} {{lb|en|uncountable}} [[news|News]]; [[tidings]] {{defdate|from 10th c.}}
+#* {{RQ:Orwell Animal Farm|1}}
+#*: '''Word''' had gone round during the day that old Major, the prize Middle White boar, had had a strange dream on the previous night and wished to communicate it to the other animals.
+#: {{ux|en|Have you had any '''word''' from John yet?}}
+#: {{ux|en|I've tried for weeks to get '''word''', but I still don't know where she is or if she's all right.}}
+# An [[order]]; a [[request]] or [[instruction]]; an expression of will. {{defdate|from 10th c.}}
+#: {{ux|en|He sent '''word''' that we should strike camp before winter.}}
+#: {{ux|en|Don't fire till I give the '''word'''}}
+#: {{ux|en|Their mother's '''word''' was law.}}
+# A [[promise]]; an [[oath]] or [[guarantee]]. {{defdate|from 10th c.}}
+#: {{ux|en|I give you my '''word''' that I will be there on time.}}
+#: {{syn|en|promise}}
+# A brief [[discussion]] or [[conversation]]. {{defdate|from 15th c.}}
+#: {{ux|en|Can I have a '''word''' with you?}}
+# {{lb|en|meiosis}} A minor [[reprimand]].
+#: {{ux|en|I had a '''word''' with him about it.}}
+# {{lb|en|in the plural}} ''See'' '''[[words]]'''.
+#: {{ux|en|There had been '''words''' between him and the secretary about the outcome of the meeting.}}
+# {{lb|en|theology|sometimes '''[[Word]]'''}} Communication from [[God]]; the [[message]] of the Christian [[gospel]]; the [[Bible]], [[Scripture]]. {{defdate|from 10th c.}}
+#: {{ux|en|Her parents had lived in Botswana, spreading the '''word''' among the tribespeople.}}
+#: {{syn|en|word of God|Bible}}
+# {{lb|en|theology|sometimes '''[[Word]]'''}} [[Logos]], [[Christ]]. {{defdate|from 8th c.}}
+#* {{RQ:Tyndale NT|John|I|text=And that '''worde''' was made flesshe, and dwelt amonge vs, and we sawe the glory off yt, as the glory off the only begotten sonne off the father, which '''worde''' was full of grace, and verite.}}
+#: {{syn|en|God|Logos}}
+
+=====Usage notes=====
+In English and other languages with a tradition of space-delimited writing, it is customary to treat "word" as referring to any sequence of characters delimited by spaces. However, this is not applicable to languages such as [[Chinese]] and [[Japanese]], which are normally written without spaces, or to languages such as [[Vietnamese]], which are written with spaces delimiting [[syllable]]s.
+
+In computing, the size (length) of a word, while being fixed in a particular machine or processor family design, can be different in different designs, for many reasons. See {{w|Word (computer architecture)}} for a full explanation.
+
+=====Synonyms=====
+* [[vocable]]; ''see also'' '''[[Thesaurus:word]]'''
+
+=====Derived terms=====
+{{col4|en
+|action word
+|afterword
+|a-word
+|babble word
+|bad word
+|bareword
+|baseword
+|breathe a word
+|bug-word
+|buzzword
+|b-word
+|byword
+|catchword
+|codeword
+|compound predicate word
+|compound word
+|content word
+|counterword
+|crossword
+|curse word
+|cuss word
+|c-word
+|description word
+|directed acyclic word graph
+|dirty word
+|doubleword
+|dword
+|d-word
+|Dyck word
+|empty word
+|famous last words
+|[[fighting word]], [[fighting words]]
+|five-dollar word
+|foreword
+|fossil word
+|four-letter word
+|frankenword
+|from the word go
+|function word
+|f-word
+|gainword
+|[[get a word in edgeways]], [[get a word in edgewise]]
+|get the word out
+|ghost word
+|good as one's word
+|good word
+|guideword
+|g-word
+|halfword
+|hard word
+|have a quiet word
+|have a word
+|have a word in someone's ear
+|have a word with oneself
+|have words
+|headword
+|h-word
+|in a word
+|in so many words
+|interword
+|i-word
+|joey word
+|kangaroo word
+|keyword
+|k-word
+|[[last word]], [[last words]]
+|last-wordism
+|loaded word
+|loanword
+|longword
+|l-word
+|Lyndon word
+|magic word
+|measure word
+|metaword
+|mince words
+|multi-word
+|mum's the word
+|m-word
+|[[my word]], [[oh my word]]
+|nameword
+|nonce word
+|nonsense word
+|non-word
+|not be able to get a word in edgeways
+|n-word
+|octoword
+|of one's word
+|one's word is law
+|operative word
+|oword
+|partword
+|pass one's word
+|password
+|phoneword
+|pillow word
+|place word
+|polyword
+|portmanteau word
+|power word
+|[[procedure word]], [[proword]]
+|protoword
+|purr word
+|put in a good word
+|put words in someone's mouth
+|p-word
+|quadword
+|question word
+|qword
+|reserved word
+|root word
+|r-word
+|safeword
+|say the word
+|say word one
+|semiword
+|send word
+|sight word
+|single-word
+|snarl word
+|spelling word
+|spoken word
+|starword
+|stop word
+|subword
+|swear word
+|s-word
+|take someone's word for it
+|ten-dollar word
+|the word is go
+|twenty-five cent word
+|t-word
+|ur-word
+|vocabulary word
+|vogue word
+|v-word
+|wake word
+|war of words
+|watchword
+|weasel word
+|wh-word
+|winged word
+|Wonderword
+|wordage
+|word association
+|word-blind
+|word blindness
+|wordbook
+|word break
+|wordbuilding
+|word class
+|word cloud
+|word count
+|wordcraft
+|word divider
+|wordfast
+|word-final
+|wordfinding
+|wordflow
+|wordform
+|word formation
+|wordful
+|word for word
+|word game
+|word golf
+|word has it
+|word-hoard
+|wordhood
+|wordie
+|wording
+|word-initial
+|word is bond
+|wordish
+|word ladder
+|wordlength
+|wordless
+|wordlike
+|wordlist
+|wordlore
+|word-lover
+|wordly
+|wordmark
+|wordmeal
+|word method
+|wordmonger
+|wordness
+|wordnet
+|Word of Allah
+|word of faith
+|word of finger
+|[[Word of God]], [[word of God]], [[God's word]]
+|word of honour
+|word of mouth
+|Word of Wisdom
+|word on the street
+|word order
+|word-perfect
+|wordplay
+|wordpool
+|word problem
+|word processing
+|word processor
+|word salad
+|wordscape
+|word search
+|words fail someone
+|wordshaping
+|wordship
+|wordsmith
+|wordsome
+|words of one syllable
+|word space
+|word square
+|word-stock
+|word to the wise
+|word-wheeling
+|wordwise
+|word wrap
+|wordy
+|workword
+|wug word
+|w-word
+}}
+
+=====Descendants=====
+* {{desc|cpi|word|alts=1}}
+
+=====Translations=====
+{{trans-top|id=Q8171|unit of language}}
+{{multitrans|data=
+* Abkhaz: {{tt|ab|ажәа}}
+* Adyghe: {{tt|ady|гущыӏ}}
+* Afrikaans: {{tt+|af|woord}}
+* Albanian: {{tt+|sq|fjalë|f}}, {{tt+|sq|llaf|m}}
+* Ambonese Malay: {{tt|abs|kata}}
+* Amharic: {{tt+|am|ቃል}}
+* Arabic: {{tt+|ar|كَلِمَة|f}}
+*: Egyptian Arabic: {{tt|arz|كلمة|f|tr=kilma}}
+*: Hijazi Arabic: {{tt|acw|كلمة|f|tr=kilma}}
+* Aragonese: {{tt+|an|parola|f}}
+* Aramaic:
+*: Hebrew: {{tt|arc|מלתא|c|tr=melthā, meltho}}
+*: Syriac: {{tt|arc|ܡܠܬܐ|c|tr=melthā, meltho}}
+* Archi: {{tt|aqc|чӏат}}
+* Armenian: {{tt+|hy|բառ}}
+* Aromanian: {{tt|rup|zbor}}, {{tt|rup|cuvendã}}
+* Assamese: {{tt|as|শব্দ}}
+* Asturian: {{tt+|ast|pallabra|f}}
+* Avar: {{tt|av|рагӏул}}, {{tt|av|рагӏи}}
+* Azerbaijani: {{tt+|az|söz}}, {{tt|az|kəlmə}}
+* Balinese: {{tt|ban|kruna}}
+* Bashkir: {{tt|ba|һүҙ}}
+* Basque: {{tt|eu|hitz}}, {{tt|eu|berba}}
+* Belarusian: {{tt+|be|сло́ва|n}}
+* Bengali: {{tt+|bn|শব্দ}}, {{t|bn|লফজ|tr=lôfzô}}
+* Bikol Central: {{tt|bcl|kataga}}
+* Breton: {{tt+|br|ger|m}}, {{tt+|br|gerioù|p}}
+* Bulgarian: {{tt+|bg|ду́ма|f}}, {{tt+|bg|сло́во|n}}
+* Burmese: {{tt+|my|စကားလုံး}}, {{tt+|my|ပုဒ်}}, {{t+|my|ပဒ}}
+* Buryat: {{tt|bua|үгэ}}
+* Catalan: {{tt+|ca|paraula|f}}, {{tt+|ca|mot|m}}
+* Cebuano: {{t|ceb|pulong}}
+* Chamicuro: {{tt|ccc|nachale}}
+* Chechen: {{tt|ce|дош}}
+* Cherokee: {{tt|chr|ᎧᏁᏨ}}
+* Chichewa: {{tt|ny|mawu}}
+* Chickasaw: {{tt|cic|anompa}}
+* Chinese:
+*: Cantonese: {{t|yue|詞}}, {{t|yue|词|tr=ci4}}
+*: Dungan: {{t|dng|цы}}
+*: Mandarin: {{tt+|cmn|詞|tr=cí}}, {{tt+|cmn|词|tr=cí}}, {{tt+|cmn|單詞|tr=dāncí}}, {{tt+|cmn|单词|tr=dāncí}}, {{tt+|cmn|詞語}}, {{tt+|cmn|词语|tr=cíyǔ}}
+* Chukchi: {{tt|ckt|вэтгав|tr=vėtgav}}
+* Chuvash: {{tt|cv|сӑмах}}
+* Classical Nahuatl: {{tt|nci|tēntli}}, {{tt|nci|tlahtōlli}}
+* Crimean Tatar: {{tt|crh|söz}}
+* Czech: {{tt+|cs|slovo|n}}
+* Danish: {{tt+|da|ord|n}}
+* Dhivehi: {{tt|dv|ލަފުޒު}}
+* Drung: {{t|duu|ka}}
+* Dutch: {{tt+|nl|woord|n}}
+* Dzongkha: {{tt|dz|ཚིག}}
+* Eastern Mari: {{tt|chm|мут}}
+* Egyptian: {{t-egy|mdt|h=S43-d:t-A2}}
+* Elfdalian: {{tt|ovd|uord|n}}
+* Erzya: {{tt|myv|вал}}
+* Esperanto: {{tt+|eo|vorto}}
+* Estonian: {{tt+|et|sõna}}
+* Even: {{t|eve|төрэн}}
+* Evenki: {{t|evn|турэн}}
+* Faroese: {{tt+|fo|orð|n}}
+* Finnish: {{tt+|fi|sana}}
+* French: {{tt+|fr|mot|m}}
+* Friulian: {{tt|fur|peraule|f}}
+* Ga: {{tt|gaa|wiemɔ}}
+* Galician: {{tt|gl|palabra|f}}, {{tt|gl|verba|f}}, {{tt|gl|pravoa|f}}, {{tt+|gl|parola|f}}
+* Georgian: {{tt+|ka|სიტყვა}}
+* German: {{tt+|de|Wort|n}}
+* Gothic: {{tt|got|𐍅𐌰𐌿𐍂𐌳|n}}
+* Greek: {{tt+|el|λέξη|f}}
+*: Ancient: {{tt|grc|λόγος|m}}, {{tt|grc|ῥῆμα|n}}, {{tt|grc|λέξις|f}}, {{qualifier|Epic}} {{tt|grc|ὄψ|f}}
+* Greenlandic: {{tt|kl|oqaaseq}}
+* Guerrero Amuzgo: {{tt|amu|jñ'o}}
+* Gujarati: {{tt+|gu|શબ્દ|m}}
+* Haitian Creole: {{tt|ht|mo}}
+* Hausa: {{tt|ha|kalma}}
+* Hawaiian: {{tt|haw|huaʻōlelo}}
+* Hebrew: {{tt+|he|מילה|alt=מילה \ מִלָּה|f|tr=milá}}, {{t+|he|דבר|m|tr=davár}} {{q|Biblical}}
+* Higaonon: {{t|mba|polong}}
+* Hindi: {{tt+|hi|शब्द|m}}, {{tt+|hi|बात|f}}, {{tt|hi|लुग़त|m}}, {{t|hi|लफ़्ज़|m}}
+* Hittite: {{t|hit|𒈨𒈪𒅀𒀸|tr=memiyaš}}
+* Hungarian: {{tt+|hu|szó}}
+* Ibanag: {{t|ibg|kagi}}
+* Icelandic: {{tt+|is|orð|n}}
+* Ido: {{tt+|io|vorto}}
+* Ilocano: {{qualifier|literally}} {{tt|ilo|sao|n}}
+* Indonesian: {{tt+|id|kata}}
+* Ingush: {{tt|inh|дош}}
+* Interlingua: {{tt+|ia|parola}}, {{tt|ia|vocabulo}}
+* Irish: {{tt+|ga|focal|m}}
+* Italian: {{tt+|it|parola|f}}, {{tt+|it|vocabolo|m}}, {{tt+|it|termine|m}}
+* Japanese: {{tt+|ja|言葉|tr=ことば, kotoba}}, {{tt+|ja|単語|tr=たんご, tango}}, {{tt+|ja|語|tr=ご, go}}
+* Javanese:
+*: Carakan: {{tt+|jv|ꦠꦼꦩ꧀ꦧꦸꦁ}}
+*: Roman: {{tt|jv|tembung}}
+* K'iche': {{tt|quc|tzij}}
+* Kabardian: {{tt|kbd|псалъэ}}
+* Kabyle: {{t|kab|awal}}
+* Kaingang: {{t|kgp|vĩ}}
+* Kalmyk: {{tt|xal|үг}}
+* Kannada: {{tt+|kn|ಶಬ್ದ}}, {{tt+|kn|ಪದ}}
+* Kapampangan: {{tt|pam|kataya}}, {{tt|pam|salita}}, {{tt|pam|amanu}}
+* Karachay-Balkar: {{tt|krc|сёз}}
+* Karelian: {{tt|krl|sana}}
+* Kashubian: {{tt|csb|słowo|n}}
+* Kazakh: {{tt+|kk|сөз}}
+* Khmer: {{tt+|km|ពាក្យ}}, {{tt|km|ពាក្យសំដី}}
+* Korean: {{tt+|ko|말}}, {{tt+|ko|낱말}}, {{tt+|ko|단어(單語)}}, {{t+|ko|마디}}
+* Kurdish:
+*: Central Kurdish: {{tt+|ckb|وشە}}
+*: Northern Kurdish: {{tt+|kmr|peyv|f}}, {{tt+|kmr|bêje|f}}, {{tt+|kmr|kelîme|f}}
+* Kyrgyz: {{tt+|ky|сөз}}
+* Ladin: {{tt|lld|parola|f}}
+* Ladino: {{tt|lad|palavra|f}}, {{tt|lad|פﭏאבﬞרה|tr=palavra}}, {{tt|lad|biervo|m}}
+* Lak: {{tt|lbe|махъ}}
+* Lao: {{tt+|lo|ຄຳ}}
+* Latgalian: {{tt|ltg|vuords|m}}
+* Latin: {{tt+|la|verbum|n}}; {{tt|la|vocabulum|alt=vocābulum|n}}, {{tt|la|fatus|alt=fātus|m}}
+* Latvian: {{tt+|lv|vārds|m}}
+* Laz: {{tt|lzz|ნენა}}
+* Lezgi: {{t|lez|гаф}}
+* Ligurian: {{tt|lij|paròlla|f}}
+* Lingala: {{tt|ln|nkómbó}}
+* Lithuanian: {{tt+|lt|žodis|m}}
+* Lombard: {{tt|lmo|paròlla|f}}
+* Luxembourgish: {{tt+|lb|Wuert|n}}
+* Lü: {{tt|khb|ᦅᧄ}}
+{{trans-mid}}
+* Macedonian: {{tt+|mk|збор|m}}, {{tt+|mk|слово|n}} {{qualifier|archaic}}
+* Malay: {{tt+|ms|kata}}, {{tt+|ms|perkataan}}, {{tt+|ms|kalimah}}
+* Malayalam: {{tt+|ml|വാക്ക്}}, {{tt+|ml|പദം}}, {{tt+|ml|ശബ്ദം}}
+* Maltese: {{tt|mt|kelma|f}}
+* Maori: {{tt+|mi|kupu}}
+* Mara Chin: {{tt|mrh|bie}}
+* Marathi: {{tt+|mr|शब्द}}
+* Middle English: {{tt|enm|word}}
+* Mingrelian: {{t|xmf|ზიტყვა}}, {{t|xmf|სიტყვა}}
+* Moksha: {{tt|mdf|вал}}
+* Mongolian:
+*: Cyrillic: {{tt+|mn|үг}}
+*: Mongolian: {{tt|mn|ᠦᠭᠡ}}
+* Moroccan Amazigh: {{tt|zgh|ⴰⵡⴰⵍ}}
+* Mòcheno: {{tt|mhn|bourt|n}}
+* Nahuatl: {{tt+|nah|tlahtolli}}
+* Nanai: {{t|gld|хэсэ}}
+* Nauruan: {{tt+|na|dorer}}
+* Navajo: {{tt|nv|saad}}
+* Nepali: {{tt|ne|शब्द}}
+* North Frisian:
+*: Föhr-Amrum: {{tt|frr|wurd|n}}
+*: Helgoland: {{tt|frr|Wür|n}}
+*: Mooring: {{tt|frr|uurd|n}}
+*: Sylt: {{tt|frr|Uurt|n}}
+* Northern Sami: {{tt|se|sátni}}
+* Northern Yukaghir: {{tt|ykg|аруу}}
+* Norwegian:
+*: Bokmål: {{tt+|nb|ord|n}}
+*: Nynorsk: {{tt+|nn|ord|n}}
+* Occitan: {{tt+|oc|mot|m}}, {{tt+|oc|paraula|f}}
+* Ojibwe: {{tt|oj|ikidowin}}
+* Okinawan: {{tt|ryu|くとぅば|tr=kutuba}}
+* Old Church Slavonic:
+*: Cyrillic: {{tt|cu|слово|n}}
+*: Glagolitic: {{tt|cu|ⱄⰾⱁⰲⱁ|n}}
+* Old East Slavic: {{tt|orv|слово|n}}
+* Old English: {{tt+|ang|word|n}}
+* Old Norse: {{tt|non|orð|n}}
+* Oriya: {{tt+|or|ଶବ୍ଦ}}
+* Oromo: {{t|om|jecha}}
+* Ossetian: {{tt|os|дзырд}}, {{tt|os|ныхас}}
+* Pali: {{t|pi|pada|n}}
+* Papiamentu: {{tt|pap|palabra|f}}
+* Pashto: {{tt+|ps|لغت|tr=luġat}}, {{tt|ps|کلمه|tr=kalimâ}}
+* Persian: {{tt+|fa|واژه|tr=vâže}}, {{tt+|fa|کلمه|tr=kalame}}, {{tt+|fa|لغت|tr=loğat}}
+* Piedmontese: {{tt|pms|paròla|f}}
+* Plautdietsch: {{tt+|pdt|Wuat|n}}
+* Polabian: {{tt|pox|slüvǘ|n}}
+* Polish: {{tt+|pl|słowo|n}}
+* Portuguese: {{tt+|pt|palavra|f}}, {{tt+|pt|vocábulo|m}}
+* Punjabi: {{tt+|pa|ਸ਼ਬਦ}}
+* Romanian: {{tt+|ro|cuvânt|n}}, {{tt+|ro|vorbă|f}}
+* Romansch: {{tt|rm|pled|m}}, {{tt|rm|plaid|m}}
+* Russian: {{tt+|ru|сло́во|n}}
+* Rusyn: {{tt|rue|сло́во|n}}
+* S'gaw Karen: {{t|ksw|တၢ်ကတိၤ}}
+* Samoan: {{tt|sm|’upu}}
+* Samogitian: {{tt|sgs|žuodis|m}}
+* Sanskrit: {{tt+|sa|शब्द|m}}, {{tt+|sa|पद|n}}, {{t+|sa|अक्षरा|f}}
+* Santali: {{tt|sat|ᱨᱳᱲ}}
+* Sardinian: {{tt|sc|fueddu}}
+* Scots: {{tt|sco|wird}}, {{tt|sco|wurd}}
+* Scottish Gaelic: {{tt|gd|facal|m}}, {{tt|gd|briathar|m}}
+* Serbo-Croatian:
+*: Cyrillic: {{tt|sh|ре̑ч|f}}, {{tt|sh|рије̑ч|f}}, {{tt|sh|сло̏во|n}} {{qualifier|obsolete}}
+*: Roman: {{tt+|sh|rȇč|f}}, {{tt+|sh|rijȇč|f}}, {{tt+|sh|slȍvo|n}} {{qualifier|obsolete}}
+* Sicilian: {{tt+|scn|palora|f}}, {{tt+|scn|parola|f}}
+* Sidamo: {{t|sid|qaale}}
+* Silesian: {{tt|szl|suowo|n}}
+* Sindhi: {{tt+|sd|لفظ|tr=lafẓu|alt=لَفظُ}}
+* Sinhalese: {{tt+|si|වචනය}}
+* Skolt Sami: {{tt|sms|sääˊnn}}
+* Slovak: {{tt+|sk|slovo|n}}
+* Slovene: {{tt+|sl|beseda|f}}
+* Somali: {{tt+|so|eray}}
+* Sorbian:
+*: Lower Sorbian: {{tt|dsb|słowo|n}}
+*: Upper Sorbian: {{tt|hsb|słowo|n}}
+* Sotho: {{tt|st|lentswe}}
+* Southern Sami: {{tt|sma|baakoe}}
+* Spanish: {{tt+|es|palabra|f}}, {{tt+|es|vocablo|m}}
+* Sundanese: {{tt|su|ᮊᮨᮎᮕ᮪}}
+* Svan: {{t-needed|sva}}
+* Swahili: {{tt+|sw|neno}}
+* Swedish: {{tt+|sv|ord|n}}
+* Tagalog: {{tt+|tl|salita}}
+* Tahitian: {{tt|ty|parau}}
+* Tajik: {{tt+|tg|вожа}}, {{tt+|tg|калима}}, {{tt+|tg|луғат}}
+* Tamil: {{tt+|ta|வார்த்தை}}, {{tt+|ta|சொல்}}
+* Tatar: {{tt+|tt|сүз}}
+* Telugu: {{tt+|te|పదము}}, {{tt+|te|మాట}}
+* Thai: {{tt+|th|คำ}}
+* Tibetan: {{tt|bo|ཚིག}}
+* Tigrinya: {{tt+|ti|ቃል}}
+* Tocharian B: {{tt|txb|reki}}
+* Tofa: {{tt|kim|соот|tr=soot}}
+* Tongan: {{t-needed|to}}
+* Tswana: {{tt|tn|lefoko}}
+* Tuareg: {{tt|tmh|tăfert}}
+* Turkish: {{tt+|tr|sözcük}}, {{tt+|tr|kelime}}
+* Turkmen: {{tt|tk|söz}}
+* Tuvan: {{tt|tyv|сөс}}
+* Udmurt: {{tt|udm|кыл}}
+* Ugaritic: {{tt|uga|𐎅𐎆𐎚}}
+* Ukrainian: {{tt+|uk|сло́во|n}}
+* Urdu: {{tt|ur|شبد|m|tr=śabd}}, {{tt|ur|بات|f|tr=bāt}}, {{tt+|ur|کلمہ|m}}, {{tt+|ur|لغت|m|tr=luġat}}, {{t+|ur|لفظ|m|tr=lafz}}
+* Uyghur: {{tt|ug|سۆز}}
+* Uzbek: {{tt+|uz|soʻz}}
+* Venetian: {{tt|vec|paroła|f}}, {{tt|vec|paròła|f}}, {{tt|vec|paròla|f}}
+* Vietnamese: {{tt+|vi|từ}}, {{tt+|vi|lời}}, {{tt+|vi|nhời}}, {{tt+|vi|tiếng}}
+* Volapük: {{tt+|vo|vöd}}
+* Walloon: {{tt+|wa|mot|m}}
+* Waray-Waray: {{t|war|pulong}}
+* Welsh: {{tt+|cy|gair}}
+* West Frisian: {{tt+|fy|wurd|n}}
+* Western Cham: {{tt|cja|بۉه ڤنوۉئ}}
+* White Hmong: {{tt|mww|lo lus}}
+* Wolof: {{tt+|wo|baat}}
+* Xhosa: {{tt|xh|igama}}
+* Yagnobi: {{t|yai|гап}}
+* Yakut: {{tt|sah|тыл}}
+* Yiddish: {{tt+|yi|וואָרט|n}}
+* Yoruba: {{tt|yo|ó̩ró̩gbólóhùn kan}}, {{tt|yo|ọ̀rọ̀}}
+* Yup'ik: {{tt|esu|qanruyun}}
+* Zazaki: {{tt|zza|çeku|c}}, {{tt+|zza|kelime|c}}, {{tt+|zza|qıse|m}}, {{tt|zza|qısa|f}}
+* Zhuang: {{tt|za|cih}}
+* Zulu: {{tt+|zu|igama|c5|c6}}, {{tt|zu|uhlamvu|c11|c10}}
+{{trans-bottom}}
+
+{{trans-top|telegraphy: unit of text}}
+* Finnish: {{tt+|fi|sana}}
+* Greek: {{tt+|el|λέξη|f}}
+* Maori: {{tt+|mi|kupu}}
+{{trans-mid}}
+* Russian: {{tt+|ru|сло́во|n}}
+* Telugu: {{tt|te|సంకేత పదము}}
+{{trans-bottom}}
+
+{{trans-top|computing: fixed-size group of bits handled as a unit}}
+* Afrikaans: {{tt+|af|woord}}
+* Chinese:
+*: Mandarin: {{tt+|cmn|單字}}, {{tt+|cmn|单字|tr=dānzì}}
+* Finnish: {{tt+|fi|sana}}
+* French: {{tt+|fr|mot|m}}
+* Greek: {{tt+|el|λέξη|f}}
+* Interlingua: {{tt+|ia|parola}}
+* Italian: {{tt+|it|word|m}}
+* Japanese: {{tt+|ja|言語|tr=げんご, gengo}}
+{{trans-mid}}
+* Macedonian: {{tt+|mk|збор|m}}
+* Norwegian: {{tt+|no|ord|n}}
+* Persian: {{tt+|fa|واژه|tr=vâže}}
+* Portuguese: {{tt+|pt|palavra|f}}
+* Romanian: {{tt+|ro|cuvânt|n}}
+* Russian: {{tt+|ru|сло́во|n}}
+* Slovak: {{tt+|sk|slovo|n}}
+* Spanish: {{tt+|es|palabra|f}}
+* Swedish: {{tt+|sv|ord|n}}
+{{trans-bottom}}
+
+{{trans-top|computer science: finite string which is not a command or operator}}
+* Finnish: {{tt+|fi|sana}}
+{{trans-mid}}
+* Russian: {{tt+|ru|сло́во|n}}
+{{trans-bottom}}
+
+{{trans-top|group theory: kind of group element}}
+* Finnish: {{tt+|fi|sana}}
+{{trans-mid}}
+* Russian: {{tt+|ru|сло́во|n}}
+{{trans-bottom}}
+
+{{trans-top|fact or act of speaking, as opposed to taking action}}
+* Finnish: {{tt+|fi|sanat|p}}
+{{trans-mid}}
+{{trans-bottom}}
+
+{{trans-top|something which has been said}}
+* Arabic: {{tt+|ar|كَلِمَة|f}}, {{tt+|ar|كَلَام|m}}, {{tt|ar|قَوْل|m}}
+* Bulgarian: {{t+|bg|реч|f}}
+* Finnish: {{tt+|fi|sana}}, {{tt+|fi|puhe}}
+* French: {{tt+|fr|parole|f}}
+* German: {{tt+|de|Wort|n}}
+{{trans-mid}}
+* Malay: {{tt+|ms|perkataan}}
+* Maore Comorian: {{tt|swb|urongozi|c11}}
+* Middle English: {{tt|enm|word}}
+* Russian: {{tt+|ru|речь|f}}, {{tt+|ru|слова́|n-p}}
+* Zazaki: {{tt+|zza|qıse|c}}
+{{trans-bottom}}
+
+{{trans-see|watchword}}
+
+{{trans-see|proverb}}
+
+{{trans-top|news, tidings}}
+* Bulgarian: {{t+|bg|известие|n}}
+* Finnish: {{tt+|fi|uutiset|p}}, {{tt+|fi|sana}}
+* Malay: {{tt+|ms|berita}}, {{tt+|ms|khabar}}, {{tt|ms|kabar}}
+* Maori: {{tt+|mi|pūrongo}}
+* Middle English: {{tt|enm|word}}
+{{trans-mid}}
+* Portuguese: {{tt+|pt|notícias|f}}
+* Russian: {{tt+|ru|весть|f}}, {{tt+|ru|изве́стие|n}}, {{tt+|ru|но́вость|f}}
+* Telugu: {{tt+|te|వార్త}}
+{{trans-bottom}}
+
+{{trans-top-also|order, request, expression of will|order|request}}
+* Bulgarian: {{t+|bg|команда|f}}, {{t+|bg|заповед|f}}
+* Finnish: {{tt+|fi|sana}}
+{{trans-mid}}
+* Russian: {{tt+|ru|сло́во|n}}
+{{trans-bottom}}
+
+{{trans-top|promise}}
+* Afrikaans: {{tt|af|erewoord}}
+* Albanian: {{tt+|sq|sharje|f}}
+* Armenian: {{tt+|hy|խոսք}}, {{tt+|hy|խոստում}}
+* Breton: {{tt+|br|ger|m}}
+* Bulgarian: {{t+|bg|обещание|n}}, {{t+|bg|дума|f}}
+* Catalan: {{tt+|ca|paraula|f}}
+* Chinese:
+*: Mandarin: {{tt+|cmn|諾言}}, {{tt+|cmn|诺言|tr=nuòyán}}
+* Czech: {{tt+|cs|slovo|n}}, {{tt+|cs|slib|m}}
+* Dutch: {{tt+|nl|erewoord|n}}, {{tt+|nl|woord|n}}
+* Finnish: {{tt+|fi|sana}}
+* French: {{tt+|fr|parole|f}}
+* Galician: {{tt|gl|palabra|f}}
+* German: {{tt+|de|Ehrenwort|n}}
+* Greek: {{tt+|el|λόγος|m}}
+* Haitian Creole: {{tt|ht|pawòl}}
+* Hungarian: {{tt+|hu|szó}}
+* Interlingua: {{tt|ia|parolaa}}
+* Italian: {{tt+|it|parola|f}}
+* Japanese: {{tt+|ja|約束|tr=やくそく, yakusoku}}, {{tt+|ja|誓い|tr=ちかい, chikai}}
+{{trans-mid}}
+* Korean: {{tt+|ko|말}}, {{tt+|ko|약속(約束)}}
+* Lithuanian: {{tt+|lt|žodis|m}}
+* Macedonian: {{tt+|mk|збор|m}}
+* Malay: {{tt+|ms|janji}}
+* Malayalam: {{tt+|ml|വാക്ക്}}
+* Middle English: {{tt|enm|word}}
+* Norwegian: {{tt+|no|ord|n}}, {{tt+|no|lovnad|m}}
+* Persian: {{tt+|fa|پیمان|tr=peymân}}, {{tt+|fa|قول|tr=qol}}
+* Polish: {{tt+|pl|słowo|n}}
+* Portuguese: {{tt+|pt|palavra|f}}, {{tt+|pt|promessa|f}}
+* Romanian: {{tt|ro|[[cuvânt]] [[de]] [[onoare]]|n}}
+* Russian: {{tt+|ru|сло́во|n}}, {{tt+|ru|обеща́ние|n}}
+* Slovak: {{tt|sk|čestné slovo|n}}
+* Slovene: {{tt+|sl|častna beseda|f}}, {{tt+|sl|beseda|f}}
+* Spanish: {{tt+|es|palabra|f}}
+* Swedish: {{tt+|sv|ord|n}}
+* Telugu: {{tt+|te|మాట}}
+* Zulu: {{tt|zu|isithembiso|c7|c8}}
+{{trans-bottom}}
+
+{{trans-top|brief discussion}}
+* Finnish: {{tt|fi|[[pari]] [[sanaa]]}}
+* Ladino: {{tt|lad|byerveziko}}
+* Malay: {{tt+|ms|perbincangan}}
+* Maori: {{tt|mi|matapakinga}}
+* Middle English: {{tt|enm|word}}
+{{trans-mid}}
+* Portuguese: {{tt+|pt|palavra|f}}
+* Russian: {{tt+|ru|разгово́р|m}}
+* Telugu: {{tt+|te|చర్చ}}
+{{trans-bottom}}
+
+{{trans-top|angry debate; argument}}
+* Bulgarian: {{t+|bg|спор|m}}
+* Dutch: {{tt+|nl|woordenwisseling|f}}
+* Finnish: {{tt+|fi|riita}}, {{tt+|fi|kiista}}, {{tt+|fi|sanailu}}, {{tt|fi|sananvaihto}}
+{{trans-mid}}
+* Norwegian: {{tt|no|krangel|m}}
+* Russian: {{tt+|ru|перебра́нка|f}}
+{{trans-bottom}}
+
+{{trans-top|Christ}}
+* Arabic: {{tt|ar|كلمة الله}}
+* Burmese: {{tt|my|နှုတ်ကပတ်တော်သည်}}
+* Chinese:
+*: Mandarin: {{tt+|cmn|道|tr=dào}}
+* Finnish: {{tt|fi|Sana}}
+* French: {{tt+|fr|Verbe|m}}, {{tt+|fr|verbe|m}}
+{{trans-mid}}
+* Hungarian: {{tt+|hu|ige}}
+* Middle English: {{tt|enm|word}}
+* Occitan: {{tt+|oc|vèrbe|m}}, {{tt+|oc|vèrb|m}}
+* Oriya: {{tt+|or|ବାକ୍ୟ}}
+* Tajik: {{tt|tg|Калом}}
+* Telugu: {{tt+|te|దేవుడు}}
+{{trans-bottom}}
+
+{{trans-top|the word of God}}
+* Armenian: {{tt+|hy|բան}}
+* Catalan: {{tt+|ca|paraula|f}}
+* Czech: {{tt|cs|slovo boží|n}}
+* Finnish: {{tt+|fi|sana}}
+* French: {{tt+|fr|parole|f}}
+* German: {{tt+|de|Wort|n}}
+* Greek: {{tt+|el|λόγος|m}}
+* Indonesian: {{tt+|id|firman}}
+* Interlingua: {{tt+|ia|parola}}, {{tt+|ia|verbo}}
+* Italian: {{tt+|it|parola|f}}, {{tt+|it|verbo|m}}
+* Japanese: {{tt+|ja|福音|tr=ふくいん, fukuin}}
+* Korean: {{tt+|ko|복음(福音)}}, {{tt+|ko|말씀}}
+* Lingala: {{tt|ln|liloba}}
+{{trans-mid}}
+* Luxembourgish: {{tt+|lb|Wuert|n}}
+* Macedonian: {{tt|mk|божја реч|f}}
+* Malay: {{tt|ms|sabda}}, {{tt|ms|firman}}
+* Maore Comorian: {{tt|swb|Urongozi wa Mungu|c11}}
+* Norwegian: {{tt+|no|ord|n}}
+* Persian: {{tt+|fa|گفتار|tr=goftâr}}
+* Polish: {{tt|pl|Słowo Boże|n}}
+* Portuguese: {{tt+|pt|verbo}}, {{tt+|pt|palavra|f}}, {{tt|pt|palavra do Senhor|f}}, {{tt|pt|palavra divina|f}}, {{tt|pt|palavra de Deus|f}}
+* Romanian: {{tt+|ro|cuvânt|n}}
+* Russian: {{t|ru|сло́во бо́жье|n}}
+* Slovak: {{tt|sk|slovo božie|n}}, {{tt|sk|božie slovo|n}}
+* Telugu: {{tt+|te|వాణి}}
+}}<!-- close {{multitrans}} -->
+{{trans-bottom}}
+
+====Verb====
+{{en-verb}}
+
+# {{lb|en|transitive}} To [[say]] or [[write]] (something) using particular words; to [[phrase]] (something).
+#: {{syn|en|express|phrase|put into words|state}}
+#: {{ux|en|I’m not sure how to '''word''' this letter to the council.}}
+# {{lb|en|transitive|obsolete}} To [[flatter]] with words, to [[cajole]].
+#* {{quote-book|en|year=1607|author=William Shakespeare|title=Anthony and Cleopatra|section=act 5, scene 2|passage=He '''words''' me, girls, he '''words''' me, that I should not / be noble to myself.}}
+# {{lb|en|transitive}} To [[ply]] or [[overpower]] with words.
+#* {{quote-book|en|date=November 30 1621|author=James Howell|title=letter to Francis Bacon, from Turin|passage={{...}} if one were to be '''worded''' to death, Italian is the fittest Language [for that task]}}
+#* {{quote-journal|en|date=April 1829|title=Webster's Dictionary|magazine=The North American Review|volume=28|page=438|passage={{...}} if a man were to be worded to death, or stoned to death by words, the High-Dutch were the fittest [language for that task].}}
+# {{lb|en|transitive|rare}} To [[conjure]] with a word.
+#* {{circa|1645–1715}} {{w|Robert South}}, ''Sermon on Psalm XXXIX. 9'':
+#*: Against him {{...}} who could '''word''' heaven and earth out of nothing, and can when he pleases '''word''' them into nothing again.
+#* {{quote-journal|en|year=1994|title=Liminal Postmodernisms|journal=Postmodern Studies|volume=8|page=162|passage="Postcolonialism" might well be another linguistic construct, desperately begging for a referent that will never show up, simply because it never existed on its own and was literally '''worded''' into existence by the very term that pretends to be born from it.}}
+#* {{quote-book|en|year=2013|author=Carla Mae Streeter|title=Foundations of Spirituality: The Human and the Holy|isbn=0814680712|page=92|passage=The being of each person is '''worded''' into existence in the Word, {{...}}}}
+# {{lb|en|intransitive|archaic}} To [[speak]], to use words; to [[converse]], to [[discourse]].
+#* {{RQ:Keats Lamia|poem=Hyperion|book=II|page=181|passage=Thus '''wording''' timidly among the fierce: / "O Father, I am here the simplest voice, {{...}}"}}
+
+=====Derived terms=====
+{{der3|en
+|misword
+|reword
+|wordable
+|worder
+|word it
+}}
+
+=====Translations=====
+{{trans-top|to say or write using particular words}}
+{{multitrans|data=
+* Bulgarian: {{tt+|bg|изразява}}
+* Catalan: {{tt+|ca|redactar}}
+* Chinese:
+*: Mandarin: {{tt+|cmn|措辞|sc=Hani}}
+* Danish: {{tt|da|formulere}}
+* Dutch: {{tt+|nl|verwoorden}}, {{tt|nl|onder woorden brengen}}, {{tt+|nl|formuleren}}
+* Finnish: {{tt+|fi|muotoilla}} {{q|to formulate}}; {{tt+|fi|pukea sanoiksi}} {{q|to put into words}}
+* French: {{tt+|fr|formuler}}
+* Greek: {{tt+|el|διατυπώνω}}, {{tt+|el|συντάσσω}}
+{{trans-mid}}
+* Hebrew: {{tt|he|ניסח|tr=nisákh}}
+* Hungarian: {{tt|hu|megfogalmazn}}
+* Icelandic: {{tt|is|orða}}
+* Macedonian: {{tt|mk|изразува}}, {{tt|mk|формулира}}
+* Portuguese: {{tt+|pt|frasear}}
+* Russian: {{tt+|ru|формули́ровать}}
+* Spanish: {{tt+|es|redactar}}
+* Swedish: {{tt+|sv|formulera}}
+{{trans-bottom}}
+
+{{trans-top|to flatter with words}}
+* Finnish: {{tt+|fi|imarrella}}
+{{trans-mid}}
+{{trans-bottom}}
+
+{{trans-top|to ply or overpower with words}}
+* Finnish: {{tt+|fi|puhua}}
+{{trans-mid}}
+{{trans-bottom}}
+
+{{trans-top|to conjure with a word}}
+* Finnish: {{tt+|fi|loitsia}}
+{{trans-mid}}
+{{trans-bottom}}
+
+{{trans-top|to speak}}
+* Finnish: {{tt+|fi|virkkaa}} {{q|archaic or literary}}
+{{trans-mid}}
+}}<!--close {{multitrans}} -->
+{{trans-bottom}}
+
+====Interjection====
+{{en-interj}}
+
+# {{lb|en|slang|AAVE}} [[truth|Truth]], [[indeed]], that is the truth! The shortened form of the statement "My word is my bond."
+#: {{ux|en|"Yo, that movie was epic!" / "'''Word'''?" ("You speak the truth?") / "'''Word'''." ("I speak the truth.")}}
+# {{lb|en|slang|emphatic|stereotypically|AAVE}} An abbreviated form of {{m|en|word up}}; a statement of the acknowledgment of fact with a hint of nonchalant approval.
+#* {{quote-book|en|year=2004|author=Shannon Holmes|title=Never Go Home Again: A Novel|page=218|passage="{{...}} Know what I'm sayin'?" / "'''Word'''!" the other man strongly agreed. "Let's do this — "}}
+#* {{quote-book|en|year=2007|author=Gabe Rotter|title=Duck Duck Wally: A Novel|page=105|passage="{{...}} Not bad at all, man. Worth da wait, dawg. '''Word'''." / "You liked it?" I asked dumbly, stoned still, and feeling victorious. / "Yeah, man," said Oral B. "'''Word''' up. {{...}}"}}
+#* {{quote-book|en|year=2007|author=Relentless Aaron|title=The Last Kingpin|page=34|passage="{{...}} I mean, I don't blame you... '''Word'''! {{...}}"}}
+
+====Quotations====
+* {{seeCites|en}}
+
+====See also====
+* [[allomorph]]
+* [[compound word]]
+* [[grapheme]]
+* [[idiomatic]]
+* [[lexeme]]
+* [[listeme]]
+* [[morpheme]]
+* [[orthographic]]
+* [[phrase]]
+* [[set phrase]]
+* [[syllable]]
+* [[term]]
+
+===Etymology 2===
+Variant of {{m|en|worth||to become, turn into, grow, get}}, from {{inh|en|enm|worthen}}, from {{inh|en|ang|weorþan|t=to turn into, become, grow}}, from {{inh|en|gmw-pro|*werþan}}, from {{inh|en|gem-pro|*werþaną|t=to turn, turn into, become}}. More at {{section link|worth#Verb}}.
+
+====Verb====
+{{head|en|verb}}
+
+# {{alt form|en|worth|t=to become}}.
+
+===See also===
+* [[Appendix:Wordhood]]
+
+===Further reading===
+* {{pedia}}
+
+===Anagrams===
+* {{anagrams|en|a=dorw|drow}}
+
+[[Category:English autological terms]]
+[[Category:en:Communication]]
+[[Category:en:Semantics]]
+
+----
+
+==Afrikaans==
+
+===Etymology===
+From {{inh|af|nl|worden}}, from {{inh|af|dum|werden}}, from {{inh|af|odt|werthan}}, from {{inh|af|gem-pro|*werþaną}}.
+
+===Pronunciation===
+* {{IPA|af|/vɔrt/}}
+* {{audio|af|LL-Q14196 (afr)-Oesjaar-word.wav|Audio}}
+
+===Verb===
+{{af-verb}}
+
+# to [[become]]; to [[get]] {{gloss|to change one’s state}}
+#: {{ux|af|Ek het ryk '''geword'''.|t=I '''became''' rich.}}
+#: {{ux|af|Ek '''word''' ryk.|t=I '''am becoming''' rich.}}
+#: {{ux|af|Sy '''word''' beter.|t=She '''is getting''' better.}}
+# {{non-gloss definition|Forms the present passive voice when followed by a past participle}}
+#: {{ux|af|Die kat '''word''' gevoer.|t=The cat '''is being''' fed.}}
+
+====Usage notes====
+* The verb has an archaic preterite '''{{m|af|werd}}''': ''Die kat <u>werd</u> gevoer.'' (“The cat <u>was</u> fed.”) In contemporary Afrikaans the perfect is used instead: ''Die kat <u>is</u> gevoer.''
+
+[[Category:Afrikaans auxiliary verbs]]
+[[Category:Afrikaans irregular verbs]]
+
+----
+
+==Chinese Pidgin English==
+
+===Alternative forms===
+* {{alter|cpi|𭉉||Chinese characters}}
+
+===Etymology===
+From {{inh|cpi|en|word}}.
+
+===Noun===
+{{head|cpi|noun}}
+
+# [[#English|word]]
+#* {{quote-book|cpi
+|author=T‘ong Ting-Kü
+|year=1862
+|title=Ying Ü Tsap T’sün, or The Chinese and English Instructor
+|volume=6
+|page=
+|location=Canton
+|passage=挨仙㕭'''𭉉'''
+|tr=Aai1 sin1 jiu1 wut3.
+|t=I will send you word.
+|lit=I send you word.
+}}
+
+----
+
+==Dutch==
+
+===Pronunciation===
+* {{IPA|nl|/ʋɔrt/}}
+* {{rhymes|nl|ɔrt|s=1}}
+* {{audio|nl|Nl-word.ogg|audio}}
+
+===Verb===
+{{head|nl|verb form}}
+
+# {{nl-verb form of|p=1|n=sg|t=pres|m=ind|worden}}
+# {{nl-verb form of|m=imp|worden}}
+
+----
+
+==Middle English==
+
+===Alternative forms===
+* {{alter|enm|wurd|weord|vord|woord|wourd|worde}}
+
+===Etymology===
+From {{inh|enm|ang|word}}, from {{inh|enm|gmw-pro|*word}}, from {{inh|enm|gem-pro|*wurdą}}, from {{inh|enm|ine-pro|*werdʰh₁om}}. {{doublet|enm|verbe}}.
+
+===Pronunciation===
+* {{IPA|enm|/wurd/|/woːrd/}}
+
+===Noun===
+{{enm-noun|wordes|pl2=word|pl2_qual=Early ME}}
+
+# A {{l|en|word}} {{gloss|separable, discrete linguistic unit}}
+#* {{quote-book|enm|year=a.1400|author={{w|Geoffrey Chaucer}}|title={{w|Troilus and Criseyde}}|chapter=Book II|line= 22-28|passage=  Ȝe knowe ek that in fourme of ſpeche is chaunge / With-inne a thousand ȝeer, and '''wordes''' tho / That hadden pris now wonder nyce and ſtraunge / Us thenketh hem, and ȝet thei ſpake hem so / And ſpedde as wel in loue as men now do|translation=You also know that the form of language is in flux; / within a thousand years, '''words''' / that had currency; really weird and bizarre / they seem to us now, but they still spoke them / and accomplished as much in love as men do now.}}
+# A [[statement]]; a linguistic unit said or [[written]] by someone:
+## A [[speech]]; a formal [[statement]].
+## A [[byword]] or maxim; a short expression of truth.
+## A [[promise]]; an [[oath]] or [[guarantee]].
+## A [[motto]]; a [[expression]] associated with a person or people.
+## A piece of [[news]] {{gloss|often warning or recommending}}
+## An [[order]] or [[directive]]; something necessary.
+## A [[religious]] precept, [[stricture]], or belief.
+# [[discourse|Discourse]]; the [[exchange]] of statements.
+# The act of [[speaking]] {{gloss|especially as opposed to action}}
+# The [[basic]], non-figurative reading of something.
+# The way one [[speaks]] {{gloss|especially with modifying adjective}}
+# {{lb|enm|theology}} The [[Logos]] {{gloss|Jesus Christ}}
+#* {{RQ:Wycliffe NT Lichfield|book=John|chapter=1|verse=1|leaf=44|side=r|column=2|passage=IN þe bigynnyng was þe '''woꝛd''' .· ⁊ þe '''woꝛd''' was at god / ⁊ god was þe '''woꝛd'''|translation=In the beginning was the '''Word''', and the '''Word''' was with God, and God was the '''Word'''.}}
+# {{lb|enm|rare}} The human faculty of [[language]] as a whole.
+
+====Related terms====
+{{rel3|enm|bodeword|byword|hereword|mysword|wacche word|worden|wordy|wytword}}
+
+====Descendants====
+* {{desc|en|word}}
+* {{desc|sco|wird|wourd}}
+
+====References====
+* {{R:MED Online|entry= wō̆rd|part of speech=n |id=MED53418 |accessdate=27 February 2020}}
+
+[[Category:enm:Directives]]
+[[Category:enm:Language]]
+[[Category:enm:Religion]]
+[[Category:enm:Talking]]
+
+----
+
+==Old English==
+
+===Alternative forms===
+* {{alter|ang|ƿord}}
+* {{alter|ang|wyrde}}
+
+===Pronunciation===
+* {{ang-IPA|word}}
+
+===Etymology 1===
+{{root|ang|ine-pro|*werh₁-|*dʰeh₁-}}
+From {{inh|ang|gmw-pro|*word}}, from {{inh|ang|gem-pro|*wurdą}}.
+
+====Noun====
+{{ang-noun|n|word}}
+
+# [[#English|word]]
+# [[speech]], [[utterance]], [[statement]]
+# {{lb|ang|grammar}} [[verb]]
+# [[news]], [[information]], [[rumour]]
+# [[command]], [[request]]
+
+=====Declension=====
+{{ang-decl-noun-a-n|word}}
+
+=====Derived terms=====
+{{der3|ang
+|bīword
+|ġylpword
+|wordbōc
+|wordfæst
+|wordiġ
+|witword
+}}
+
+=====Descendants=====
+* {{desc|enm|word|wurd|weord}}
+** {{desc|sco|word|wourd}}
+** {{desc|en|word}}
+
+===Etymology 2===
+{{root|ang|ine-pro|*Hwerdʰ-}}
+{{unk|ang}}. Perhaps ultimately from {{der|ang|ine-pro|*wr̥dʰos|t=sweetbriar}}. Compare {{cog|la|rubus||bramble}}, {{cog|fa|گل|tr=gol||flower}}.
+
+====Noun====
+{{head|ang|noun|g=?}}
+
+# [[thornbush]]
+
+----
+
+==Old Saxon==
+
+===Etymology===
+{{root|osx|ine-pro|*werh₁-}}
+From {{inh|osx|gmw-pro|*word}}, from {{inh|osx|gem-pro|*wurdą}}.
+
+===Pronunciation===
+* {{IPA|osx|/wɔrd/}}
+
+===Noun===
+{{osx-noun|n}}
+
+# [[#English|word]]
+
+====Declension====
+{{osx-decl-noun-a-n|word}}

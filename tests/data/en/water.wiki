@@ -1,0 +1,1159 @@
+{{also|wáter|wàter|wāter|Water}}
+==English==
+{{wikipedia|water (disambiguation)|water}}
+{{commons}}
+{{wikiquote}}
+{{wikiversity}}
+[[Image:تركيب_الماء.jpg|thumb|A water molecule.]]
+
+===Pronunciation===
+* {{a|United Kingdom}}
+** {{a|RP}} {{IPA|en|/ˈwɔːtə/}}
+*** {{audio|en|En-uk-water.ogg|Audio (UK)}}
+*** {{audio|en|LL-Q1860 (eng)-Back ache-water.wav|Audio (UK)}}
+** {{a|England|Estuary English}} {{IPA|en|[ˈwoːʔɐ]|[ˈwoːʔə]}}
+** {{a|Scotland}} {{IPA|en|/ˈwɔtər/}}, {{IPAchar|[ˈwɔtər]}}
+** {{a|dialectal}} {{IPA|en|/ˈwɒtə/|/ˈwɒtəɹ/}}
+* {{a|North America}}
+** {{a|GenAm}} {{IPA|en|/ˈwɔtəɹ/|[ˈwɔɾɚ]}}, {{enPR|wôtər}}
+** {{a|US|cot-caught|Canada}} {{IPA|en|/ˈwɑtəɹ/|[ˈwɑɾɚ]}}, {{enPR|wŏtər}}
+*** {{audio|en|en-us-water.ogg|Audio (US)}}
+** {{a|New York|Philadelphia}} {{IPA|en|/ˈwʊtəɹ/|[ˈwʊɾɚ]}}
+* {{a|Australia|NZ}} {{IPA|en|/ˈwoːtə/|[ˈwoːɾə]}}
+* {{a|InE}} {{IPA|en|[ˈwɔːʈə(r)]|[ˈʋɔːʈə(r)]}}
+**{{a|Tamil English}} {{IPA|en|[ˈʋaːʈər(ɯ)]|[ˈwaːʈər(ɯ)]}}
+* {{a|Northern English|dated|obsolete elsewhere}} {{IPA|en|/ˈwætəɹ/}}, {{IPAchar|[ˈwætə]|[ˈwæɾɚ]}}
+* {{hyphenation|en|wa|ter}}
+* {{rhymes|en|ɔːtə(ɹ)|ɒtə(ɹ)|s1=2}}
+
+===Etymology 1===
+{{root|en|ine-pro|*wed-}}
+From {{inh|en|enm|water}}, from {{inh|en|ang|wæter||water}}, from {{inh|en|gmw-pro|*watar}}, from {{inh|en|gem-pro|*watōr||water}}, from {{inh|en|ine-pro|*wódr̥||water}}.
+{{rel-top|cognates}}
+Cognate with cf, {{cog|frr|weeter||water}}, {{cog|stq|Woater||water}}, {{cog|fy|wetter||water}}, {{cog|nl|water||water}}, {{cog|nds|Water||water}}, {{cog|de|Wasser}}, {{cog|non|vatn}} ({{cog|sv|vatten||water}}, {{cog|da|vand||water}}, {{cog|nb|vann||water}}, {{cog|nn|-}} and {{cog|is|vatn||water}}, {{cog|sga|coin fodorne||otters|lit=water-dogs}}, {{cog|la|unda||wave}}, {{cog|lt|vanduõ||water}}, {{cog|ru|вода́||water}}, {{cog|sq|ujë||water}}, {{cog|grc|ὕδωρ||water}}, {{cog|hy|գետ||river}}, {{cog|sa|उदन्|tr=udán||wave, water|sc=Deva}}, {{cog|hit|𒉿𒀀𒋻|tr=wa-a-tar|sc=Xsux}}.
+{{rel-bottom}}
+
+====Noun====
+[[Image:Stilles Mineralwasser.jpg|thumb|water (1,2)]]
+{{en-noun|~}}
+
+# {{senseid|en|Q283}}{{lb|en|uncountable}} A substance (of molecular formula H<sub>2</sub>O) found at room temperature and pressure as a clear [[liquid]]; it is present naturally as [[rain]], and found in [[river]]s, [[lake]]s and [[sea]]s; its solid form is [[ice]] and its gaseous form is [[steam]].
+#: {{ux|en|By the action of electricity, the '''water''' was resolved into its two parts, oxygen and hydrogen.}}
+#* {{quote-journal|en|year=2013|month=September-October|author=[http://www.americanscientist.org/authors/detail/katie-l-burke Katie L. Burke]| magazine={{w|American Scientist}}| title=[http://www.americanscientist.org/issues/pub/2013/5/in-the-news-47 In the News]| passage=Oxygen levels on Earth skyrocketed 2.4 billion years ago, when cyanobacteria evolved photosynthesis: the ability to convert '''water''' and carbon dioxide into carbohydrates and waste oxygen using solar energy.}}
+## {{lb|en|uncountable|in particular}} The liquid form of this substance: liquid H<sub>2</sub>O.
+##: {{ux|en|May I have a glass of '''water'''?}}
+##: {{ux|en|Your plants need more '''water'''.}}
+##* '''1835''', Sir {{w|John Ross (Arctic explorer)|John Ross}}, Sir {{w|James Clark Ross}}, ''[http://books.google.com.au/books?id=SdQBAAAAYAAJ Narrative of a Second Voyage in Search of a North-west Passage &hellip;, Volume 1]'', pp.284-5
+##*: Towards the following morning, the thermometer fell to 5°; and at daylight, there was not an atom of '''water''' to be seen in any direction.
+##* '''2002''', Arthur T. Hubbard, ''Encyclopedia of Surface and Colloid Science'' {{ISBN|0824707966}}, page 4895:
+##*: A '''water''' drop placed on the surface of ice can either spread or form a lens depending on the properties of the three phases involved in wetting, i.e., on the properties of the ice, '''water''', and gas phases.
+##* {{quote-journal|en|date=2013-05-11|volume=407|issue=8835|page=80|magazine={{w|The Economist}}| title=[http://www.economist.com/news/science-and-technology/21577341-worlds-third-largest-area-ice-about-undergo-systematic The climate of Tibet: Pole-land]| passage=Of all the transitions brought about on the Earth’s surface by temperature change, the melting of ice into '''water''' is the starkest. It is binary. And for the land beneath, the air above and the life around, it changes everything.}}
+##* {{seemoreCites|en}}
+## {{lb|en|countable}} A [[serving]] of liquid water.
+##* {{quote-book|en|year=2006|author=Lori Foster, Erin McCarthy, Amy Garvey| title=Bad Boys of Summer| isbn=0758209347| page=91| passage=Joe bustled back and offered her a glass of wine but she shook her head. “Just a '''water''', please.”}}
+# {{lb|en|alchemy|philosophy}} The aforementioned liquid, considered one of [[w:Classical_element|the Classical elements]] or basic elements of alchemy.
+#: {{ux|en|And God said, Let the '''waters''' under the heaven be gathered together unto one place, and let the dry land appear: and it was so.}}
+#: {{ux|en|He showed me the river of living '''water''', sparkling like crystal, flowing from the throne of God.}}
+# {{lb|en|uncountable|or|in the plural}} Water in a body; an area of open water.
+#* {{RQ:Shakespeare Love's Labour's Lost|V|i|138|2|''Roſa.'' O vain peticioner, beg a greater matter,<br>Thou now requeſts but Mooneſhine in the '''water'''.}}
+#* {{quote-book|en|year=1913|author={{w|Joseph C. Lincoln}}| title=[http://openlibrary.org/works/OL5535161W Mr. Pratt's Patients]| chapter=1| passage='Twas early June, the new grass was flourishing everywheres, the posies in the yard—peonies and such—in full bloom, the sun was shining, and the '''water''' of the bay was blue, with light green streaks where the shoal showed.}}
+#* '''2019''', [https://web.archive.org/web/20190311070055/https://learningenglish.voanews.com/a/south-korea-proposes-rain-project-with-china-to-cut-pollution/4819207.html VOA Learning English] (public domain)
+#*: The president expressed hope that creating rain over '''waters''' between the countries would help reduce pollution.
+#*:: {{audio|en|The president expressed hope that creating rain over waters between the countries would help reduce pollution.ogg|Audio (US)}}
+#: {{ux|en|The boat was found within the territorial '''waters'''.}}
+#: {{ux|en|These seals are a common sight in the coastal '''waters''' of Chile.}}
+# {{lb|en|poetic|archaic|or|dialectal}} A body of water, almost always a river.
+#* {{RQ:Tyndale NT|Acts|8|36|clxvi|And as they went on their waye <br> they cam vnto a certayne '''water''' <br> and the gelded man ſayde: Se here is water <br> what ſhall lett me to be baptiſed?}}
+#* {{RQ:Tennyson Poems 1842|II|Morte d’Arthur|4|On one side lay the Ocean, and on one<br>Lay a great '''water''', and the moon was full.}}
+#* {{quote-book|en|author=William Allingham (ed.)|year=1865| title=The Ballad Book: a selection of the choicest British ballads| section=William and May Margaret, or the Water of Clyde|passage=But ere he came to Clyde's '''water,''' fu' loud the wind did blaw.}}
+# A combination of water and other substance(s).
+## {{lb|en|sometimes|countable}} Mineral water.
+##: {{ux|en|Perrier is the most popular '''water''' in this restaurant.}}
+## {{lb|en|countable|often|in the plural}} [[spa|Spa]] water.
+##: {{ux|en|Many people visit Bath to take the '''waters'''.}}
+## {{lb|en|pharmacy}} A [[solution]] in water of a [[gaseous]] or readily [[volatile]] [[substance]].
+##: {{ux|en|ammonia '''water'''}}
+## [[urine|Urine]]. {{defdate|from 15th c.}}
+##* {{quote-book|en|year=1999|author={{w|George R.R. Martin}}| title=A Clash of Kings| publisher=Bantam| year_published=2011| page=458| passage=Ser Dunaver's squire Jodge could not hold his '''water''' when he slept.}}
+## [[amniotic fluid|Amniotic fluid]] or the [[amniotic sac]] containing it. {{qual|Used only in the plural in the UK but often also in the singular in North America. (The Merriam-Webster Medical Dictionary says "often used in plural; also: [[bag of waters]]".)}}
+##: {{ux|en|Before the child is born, the pregnant woman’s '''water''' breaks. {{qualifier|North America}}}}
+##: {{ux|en|Before your child is born, your '''water(s)''' will break. {{qualifier|North America}}}}
+##: {{ux|en|Before the child is born, the pregnant woman’s '''waters''' break. {{qualifier|UK}}}}
+## {{lb|en|colloquial|medicine}} Fluids in the body, especially when causing [[swelling]].
+##: {{ux|en|He suffers from '''water''' on the knee.}}
+# {{lb|en|figuratively|in the plural|or|in the singular}} A state of affairs; conditions; usually with an adjective indicating an adverse condition.
+#: {{ux|en|The rough '''waters''' of change will bring about the calm after the storm.}}
+# {{lb|en|colloquial|figuratively}} A person's [[intuition]]. <!--is this always in the plural?-->
+#: {{ux|en|I know he'll succeed. I feel it in my '''waters'''.}}
+# {{lb|en|uncountable|dated|finance}} Excess valuation of securities.
+#* {{quote-journal|en|title=Too Much '''Water''' to Suit Cummins| passage=Iowa Governor Will Fight Rock Island Reorganization. He Says That Under the New Plan Too Much '''Water''' Is Put Into the Stock&mdash;Believes Plan Is Out of Harmony with Iowa Laws.| work=The Atlanta Constitution| date=August 2, 1902}}
+#* {{quote-journal|en|title=Says Stock ''''Water'''' Didn't Affect Fare|work=New York Times| date=April 11, 1920| passage=the outstanding stock and bond obligations of the company were reduced from $34,000,000 to $24,000,000 by squeezing out the '''water'''.}}
+# The [[limpidity]] and [[lustre]] of a precious stone, especially a [[diamond]].
+#: {{ux|en|a diamond of the first '''water''' is perfectly pure and transparent}}
+#* {{RQ:Woolf Orlando|passage=And when she raised it to see what caused this agitation, she saw nothing—nothing but the vast solitary emerald which Queen Elizabeth had given her. And was that not enough? she asked. It was of the finest '''water'''.}}
+# A [[wavy]], [[lustrous]] pattern or decoration such as is imparted to [[linen]], [[silk]], [[metal]]s, etc.
+
+=====Alternative forms=====
+* {{l|en|wahter}}, {{l|en|wahtuh}} {{qualifier|eye dialect}}
+
+=====Synonyms=====
+* See also [[Thesaurus:water]]
+* See also [[Thesaurus:urine]]
+
+=====Antonyms=====
+* {{sense|liquid H<sub>2</sub>O}} {{l|en|ice}}, {{l|en|steam}}, {{l|en|water vapor}}/[[water vapour]]
+* {{sense|basic elements}} {{l|en|earth}}, {{l|en|air}}/[[wind]], [[fire]]; [[wood]], [[metal]]; [[void]]/[[ether]]
+
+=====Hypernyms=====
+* {{sense|chemical having the formula H<sub>2</sub>O}} {{l|en|chemical}}, {{l|en|substance}}
+* {{sense|liquid H<sub>2</sub>O}} {{l|en|liquid}}, {{l|en|fluid}}
+* {{sense|basic elements}} {{l|en|element}}
+* {{sense|urine}} {{l|en|body fluid}}, {{l|en|bodily fluid}}, {{l|en|biofluid}}
+
+=====Hyponyms=====
+* {{sense|chemical having the formula H<sub>2</sub>O}} {{l|en|heavy water}}; [[ice]], [[steam]], [[water vapor]]/[[water vapour]]
+* {{sense|liquid H<sub>2</sub>O}} {{l|en|drinkwater}}, {{l|en|freshwater}}, {{l|en|meltwater}}, {{l|en|mineral water}}; {{l|en|hard water}}, {{l|en|soft water}}
+
+=====Meronyms=====
+* {{sense|chemical having the formula H<sub>2</sub>O}} {{l|en|hydrogen}}, {{l|en|oxygen}}
+
+=====Derived terms=====
+{{col4-u|en|
+|above water
+|Allan Water
+|free water
+|American water spaniel
+|ammonia water
+|antiwater
+|artesian water
+|Ashford-in-the-Water
+|{{l|en|backwater}}, {{l|en|back water}}, {{l|en|back-water}}
+|{{l|en|barley water}}, {{l|en|barley-water}}
+|bathwater
+|bilgewater
+|{{l|en|black water}}, {{l|en|blackwater}}
+|black-water rafting
+|blood in the water
+|blood is thicker than water
+|blow someone out of the water
+|{{l|en|blue water}}, {{l|en|bluewater}}, {{l|en|blue-water}}
+|body of water
+|bongwater
+|bottled water
+|bound water
+|Bourton-on-the-Water
+|brackishwater
+|branch water
+|bread and water
+|{{l|en|break water}}, {{l|en|breakwater}}
+|Cairn Water
+|carbonated water
+|Carron Water
+|carry someone's water
+|carry water for
+|casual water
+|catchwater
+|chlorine water
+|coastal waters
+|{{l|en|cold-water}}, {{l|en|cold water}}
+|come hell or high water
+|creekwater
+|cutwater
+|dead in the water
+|dead water
+|{{l|en|deep water}}, {{l|en|Deep Water}}, {{l|en|deep-water}}, {{l|en|deepwater}}, {{l|en|Deepwater}}
+|{{l|en|Derwentwater}}, {{l|en|Derwent Water}}
+|{{l|en|dew water}}, {{l|en|dewwater}}
+|dillwater
+|dishwater
+|distilled water
+|ditchwater
+|domestic hot water
+|doubly labeled water
+|Douglas Water
+|drinking water
+|Ettrick Water
+|European water vole
+|Eye Water
+|eyewater
+|fairwater
+|[[feedwater]], [[feed water]]
+|firewater
+|first water
+|fish out of water
+|flatwater
+|[[floodwater]], [[flood water]]
+|flower water
+|formation water
+|fossil water
+|{{l|en|fountain water}}, {{l|en|fountainwater}}
+|free water
+|fresh water
+|{{l|en|freshwater}}, {{l|en|fresh-water}}
+|giant water bug
+|Glaisnock Water
+|glass water
+|{{l|en|gray water}}, {{l|en|grey water}}, {{l|en|graywater}}, {{l|en|greywater}}
+|green water
+|gripe water
+|{{l|en|ground water}}, {{l|en|groundwater}}
+|gypwater
+|hard water
+|headwater
+|heavy water
+|hexagonal water
+|holy water
+|hot water heater
+|hell or high water
+|high-water
+|{{l|en|high water}}, {{l|en|highwater}}
+|high-water mark
+|hold one's water
+|hold water
+|holy water
+|hot water
+|hot water bottle
+|ice water
+|international waters
+|Irish water spaniel
+|Javelle water
+|{{l|en|jerk water}}, {{l|en|jerk-water}}, {{l|en|jerkwater}}
+|juvenile water
+|keep one's head above water
+|lakewater
+|large-headed water snake
+|laurel water
+|lavender water
+|light water
+|like water
+|like a duck takes to water
+|like water off a duck's back
+|{{l|en|lime water}}, {{l|en|limewater}}
+|lithia water
+|long drink of water
+|low water
+|Lunan Water
+|make water
+|meltwater
+|meteoric water
+|midwater
+|milk-and-water
+|mineral water
+|{{l|en|mop water}}, {{l|en|mopwater}}
+|{{l|en|mud water}}, {{l|en|mudwater}}
+|napha water
+|nonwater
+|not have both oars in the water
+|oceanwater
+|open water
+|overwater
+|pass water
+|personal water craft
+|{{l|en|piss water}}, {{l|en|pisswater}}
+|polywater
+|pomewater
+|pondwater
+|poolwater
+|porewater
+|Portuguese Water Dog
+|precipitable water
+|process hot water
+|produced water
+|quarry water
+|quinine water
+|rainwater
+|{{l|en|red water}}, {{l|en|redwater}}
+|reticulated water
+|rice water
+|river water
+|{{l|en|rose water}}, {{l|en|rosewater}}
+|running water
+|salt water
+|{{l|en|sea water}}, {{l|en|seawater}}
+|seltzer water
+|{{l|en|semi-heavy water}}, {{l|en|semiheavy water}}
+|semiwater
+|{{l|en|shearwater}}, {{l|en|sheerwater}}
+|sinkwater
+|slack water
+|slickwater
+|smell blood in the water
+|soda water
+|{{l|en|soft water}}, {{l|en|softwater}}
+|Southampton Water
+|sparkling water
+|spa water
+|{{l|en|spring water}}, {{l|en|spring-water}}, {{l|en|springwater}}
+|spurnwater
+|still water
+|still water runs deep
+|stormwater
+|streamwater
+|strong-water
+|sugarwater
+|sugar water
+|super-heavy water
+|surface water
+|surfeit water
+|{{l|en|sweetwater}}, {{l|en|sweet water}}
+|tailwater
+|take on water
+|tall drink of water
+|tap water
+|territorial waters
+|{{l|en|test the waters}}, {{l|en|test the water}}
+|throw cold water on
+|tidewater
+|tobacco water
+|toilet water
+|tonic water
+|topwater
+|tread water
+|tritiated water
+|uncharted water
+|{{l|en|under water}}, {{l|en|underwater}}
+|Vichy water
+|Vienna Standard Mean Ocean Water
+|Virginia Water
+|walk on water
+|{{l|en|waste water}}, {{l|en|wastewater}}
+|water's edge
+|water aerobics
+|waterage
+|water bag
+|water bailiff
+|water balance
+|water ballet
+|water balloon
+|{{l|en|water-based}}, {{l|en|waterbased}}
+|water bath
+|water bear
+|Water Bearer
+|{{l|en|water bed}}, {{l|en|water-bed}}, {{l|en|waterbed}}
+|water beetle
+|waterbike
+|waterbird
+|water birth
+|water biscuit
+|water blister
+|water-blob
+|water bloom
+|waterboard
+|water boatman
+|{{l|en|water boiler}}, {{l|en|waterboiler}}
+|waterbok
+|waterbomb
+|water bomber
+|waterborne
+|{{l|en|water bottle}}, {{l|en|waterbottle}}
+|{{l|en|water boy}}, {{l|en|waterboy}}
+|water break
+|waterbuck
+|{{l|en|water buffalo}}
+|{{l|en|water bug}}, {{l|en|waterbug}}
+|{{l|en|water bus}}, {{l|en|waterbus}}
+|water butt
+|water can
+|water cannon
+|water carriage
+|water cavy
+|water chestnut
+|water chicken
+|watercise
+|{{l|en|water clock}}, {{l|en|waterclock}}
+|water closet
+|watercoaster
+|watercock
+|{{l|en|watercolour}}, {{l|en|watercolor}}
+|water column
+|water content
+|water-cooled
+|{{l|en|water cooler}}, {{l|en|watercooler}}
+|watercourse
+|watercraft
+|watercress
+|water crow
+|water cure
+|water cycle
+|water devil
+|water diviner
+|water doctor
+|water dog
+|waterdrop
+|water dropwort
+|water dumping
+|water elephant
+|water engine
+|water equivalent
+|waterfall
+|water feature
+|{{l|en|water fight}}, {{l|en|waterfight}}
+|water flag
+|water flea
+|waterflood
+|water for injection
+|water fountain
+|{{l|en|water fowl}}, {{l|en|waterfowl}}
+|waterfowler
+|waterfowling
+|water frame
+|{{l|en|waterfree}}, {{l|en|water-free}}
+|waterfront
+|waterful
+|water gap
+|water garden
+|water gas
+|{{l|en|water gate}}, {{l|en|watergate}}
+|water gauge
+|water glass
+|water gruel
+|water gun
+|water hammer
+|water hardness
+|water haul
+|water heater
+|water hemlock
+|{{l|en|water hen}}, {{l|en|waterhen}}
+|{{l|en|waterhole}}, {{l|en|water-hole}}, {{l|en|water hole}}
+|{{l|en|water horse}}, {{l|en|waterhorse}}
+|water horsetail
+|water hyacinth
+|water ice
+|water injection
+|water intoxication
+|waterish
+|water jacket
+|water joint
+|waterjug
+|water jump
+|waterkeeper
+|water key
+|water knot
+|water landing
+|water law
+|waterleaf
+|waterless
+|{{l|en|water lettuce}}, {{l|en|water-lettuce}}
+|water level
+|waterlike
+|{{l|en|water lily}}, {{l|en|waterlily}}
+|{{l|en|water line}}, {{l|en|waterline}}
+|water-line model
+|water locust
+|waterlog
+|waterlogged
+|waterly
+|water main
+|watermaker
+|waterman
+|watermanship
+|watermark
+|watermaster
+|{{l|en|water-meadow}}, {{l|en|water meadow}}
+|water memory
+|water meter
+|watermelon
+|{{l|en|water milfoil}}, {{l|en|watermilfoil}}
+|water mill
+|water mint
+|water mocassin
+|{{l|en|water mold}} ({{ll|mul|Oomycetes}})
+|water monitor
+|water mouse
+|waterness
+|water oak
+|{{l|en|water of crystallisation}}, {{l|en|water of crystallization}}
+|water of hydration
+|water on the brain
+|water on the knee
+|water opossum
+|water organ
+|Water Orton
+|water ouzel
+|water over the dam
+|{{l|en|water park}}, {{l|en|waterpark}}
+|water parting
+|water pepper
+|water-permeable
+|water pick
+|water pig
+|water pill
+|water pillar
+|water pimpernel
+|{{l|en|water pipe}}, {{l|en|waterpipe}}
+|water pipit
+|water pistol
+|waterplane
+|water plantain
+|water plate
+|waterplay
+|water poisoning
+|water police
+|water pollution
+|water polo
+|waterpot
+|water potential
+|{{l|en|water power}}, {{l|en|waterpower}}
+|water pox
+|water privilege
+|waterproof
+|waterproofed
+|waterquake
+|water rail
+|water rat
+|water-repellent
+|water-resistant
+|water right
+|water rocket
+|Waters
+|water sapphire
+|waterscape
+|water scorpion
+|{{l|en|watershed}}, {{l|en|water-shed}}
+|watersheep
+|water shield
+|watershoot
+|water shrew
+|waterside
+|water sign
+|{{l|en|water ski}}, {{l|en|water-ski}}, {{l|en|waterski}}
+|water-skier
+|{{l|en|water skiing}}, {{l|en|water-skiing}}, {{l|en|waterskiing}}
+|waterskin
+|water-slickened
+|{{l|en|waterslide}}, {{l|en|water slide}}
+|water snake
+|water-soak
+|watersoaked
+|water softener
+|water softening
+|water-soluble
+|water souchy
+|water spaniel
+|water speedwell
+|water spider
+|water spinach
+|{{l|en|water sport}}, {{l|en|watersport}}
+|water spot
+|waterspout
+|water sprout
+|waterstained
+|water stop
+|Water Stratford
+|water strider
+|waterstuff
+|water supply
+|water table
+|water tap
+|water taxi
+|waterthrush
+|water tick
+|watertight
+|water to my mill
+|water tower
+|water trough
+|water tunnel
+|water turbine
+|water turkey
+|water under the bridge
+|Water Valley
+|{{l|en|water vapor}}, {{l|en|water-vapor}}
+|water vapor pressure
+|water vapour
+|water-vascular system
+|Waterville
+|water vole
+|water wagon
+|waterward
+|waterway
+|waterweed
+|{{l|en|water wheel}}, {{l|en|waterwheel}}
+|water white
+|water willow
+|water wings
+|water witch
+|water witcher
+|water witching
+|{{l|en|waterworks}}, {{l|en|water works}}
+|waterworn
+|waterwort
+|watery
+|water year
+|waterzooi
+|{{l|en|white water}}, {{l|en|whitewater}}
+|you can lead a horse to water but you can't make him drink
+|you never miss the water till the well runs dry
+|Ziegler's Water Rat
+|ziment water
+}}
+
+=====Descendants=====
+{{desc-top}}
+* {{desc|ase|6@Chin|bor=1}}
+* {{desc|aig|wata}}
+* {{desc|djk|wataa}}
+* {{desc|bzj|waata}}
+* {{desc|bi|wota}}
+* {{desc|wes|wata}}
+* {{desc|ca|vàter|bor=1}}
+* {{desc|gcl|wata}}
+* {{desc|gul|wata}}
+* {{desc|icr|waata}}
+* {{desc|jam|wata}}
+* {{desc|kri|wata}}
+* {{desc|rop|woda}}
+* {{desc|bzk|wáta}}
+* {{desc|fpe|wàtá}}
+* {{desc|pis|wata}}
+* {{desc|pih|worta}}
+* {{desc|srm|wáta}}
+* {{desc|es|váter|bor=1}}
+* {{desc|srn|watra}}
+* {{desc|tpi|wara}}
+{{desc-bottom}}
+
+=====Translations=====
+{{see translation subpage|Noun}}
+
+===Etymology 2===
+From {{inh|en|enm|wateren}}, from {{inh|en|ang|wæterian}}, from {{inh|en|gem-pro|*watrōną}}, {{m|gem-pro|*watrijaną}}, from {{der|en|gem-pro|*watōr|t=water}}, from {{der|en|ine-pro|*wódr̥|t=water}}.
+{{rel-top|cognates}}
+Cognate with {{cog|sco|watter||water}}, {{cog|stq|woaterje|t=to water}}, {{cog|fy|wetterje|t=to water}}, {{cog|nl|wateren|t=to water}}, {{cog|nds-de|watern|t=to water}}, {{cog|de|wässern|t=to water}}, {{cog|da|vande|t=to water}}, {{cog|sv|vattna|t=to water}}, {{cog|is|vatna|t=to water}}.
+{{rel-bottom}}
+
+====Verb====
+{{en-verb}}
+[[Image:To water the coffee tree in dry season.jpg|thumb|right|to water (1)]]
+
+# {{lb|en|transitive}} To pour water into the soil surrounding (plants).
+#* {{quote-book|en|year=1900|author=L. Frank Baum|title=The Wonderful Wizard of Oz|chapter=24|passage=Aunt Em had just come out of the house to '''water''' the cabbages when she looked up and saw Dorothy running toward her.}}
+# {{lb|en|transitive}} To wet or supply with water; to moisten; to overflow with water; to [[irrigate]].
+#* {{RQ:Milton Paradise Lost|9|passage=tears '''watering''' the ground}}
+#* {{RQ:Longfellow Evangeline|I}}
+#*: Men whose lives glided on like rivers that '''water''' the woodlands.
+# {{senseid|en|to provide with water}} {{lb|en|transitive}} To provide (animals) with water for [[drink]]ing.
+#: ''I need to '''water''' the cattle''.
+# {{lb|en|intransitive}} To get or take in water.
+#: {{ux|en|The ship put into port to '''water'''.}}
+#* {{quote-journal|en|year=1944|month=January and February|author=W. McGowan Gradon|title=Forres as a Railway Centre|journal=Railway Magazine|page=23|text=After working the 1.30 p.m. through train from Forres to Aberdeen as far as Elgin, she returns tender first with a local passenger train and is then coaled and '''watered''' at Forres shed, and eventually works back to Perth on the 10.20 p.m. through freight.}}
+# {{lb|en|transitive|colloquial}} To [[urinate]] onto.
+#: ''[[nature calls|Nature called]], so I stepped into the woods and '''watered''' a tree.''
+# {{lb|en|transitive}} To [[dilute]].
+#: ''Can you '''water''' the whisky, please?''
+# {{lb|en|transitive|dated|finance}} To overvalue (securities), especially through deceptive accounting.
+#* {{quote-journal|en|title=Calls Rail Holding Companies Threat|work=The Sun| date=April 10, 1930| passage=such agencies would make it possible for the railroads to '''water''' stock and evade the law subjecting security issues to public regulation}}
+# {{lb|en|intransitive}} To fill with or secrete water.
+#: ''Chopping onions makes my eyes '''water'''.''
+#: ''The smell of fried onions makes my mouth '''water'''.''
+# {{lb|en|transitive}} To wet and [[calender]], as cloth, so as to impart to it a [[lustrous]] appearance in [[wavy]] lines; to diversify with wavelike lines.
+#: ''to '''water''' silk''
+
+=====Synonyms=====
+* {{sense|urinate}} {{qualifier|see the list of synonyms in the entry "[[urinate]]"}}
+* {{sense|dilute}} {{l|en|water down}}
+
+=====Antonyms=====
+* {{sense|dilute}} {{l|en|refine}}
+
+=====Derived terms=====
+{{der4|en|title=Terms derived from the verb ''water''
+|bewater
+|dewater
+|rewater
+|unwater
+|unwaterable
+|unwatered
+|waterable
+|water down
+|waterer
+|watering
+|watering can
+|watering hole
+|watering place
+|watering pot
+}}
+
+=====Translations=====
+{{trans-top|to pour water into the soil surrounding (plants)}}
+{{multitrans|data=
+* Ancient Greek: {{tt|grc|ἄρδω}}
+* Arabic: {{tt|ar|سَقَى}}
+* Armenian: {{tt+|hy|ջրել}}, {{tt+|hy|ոռոգել}}
+* Azerbaijani: {{tt+|az|sulamaq}}, {{tt|az|suvarmaq}}
+* Bulgarian: {{t+|bg|поливам}}
+* Catalan: {{tt+|ca|regar}}
+* Chinese:
+*: Cantonese: {{tt|yue|淋水|tr=lam4 seoi2}}
+*: Mandarin: {{tt+|cmn|澆水}}, {{tt+|cmn|浇水|tr=jiāoshuǐ}}
+* Czech: {{tt+|cs|zalít}}, {{tt+|cs|zalévat}}
+* Danish: {{tt+|da|vande}}
+* Dutch: {{tt|nl|[[water]] [[geven]]}}, {{tt+|nl|sproeien}}, {{tt+|nl|begieten}}, {{t+|nl|wateren}}
+* Dzongkha: {{tt|dz|ཆུ}}
+* Esperanto: {{tt+|eo|akvumi}}
+* Estonian: {{tt|et|kastma}}
+* Finnish: {{tt+|fi|kastella}}
+* French: {{tt+|fr|arroser}}
+*: Old French: {{tt|fro|arouser}}
+* Galician: {{tt+|gl|augar}}, {{tt+|gl|regar}}
+* German: {{tt+|de|gießen}}, {{tt+|de|bewässern}}
+* Greek: {{tt+|el|ποτίζω}}
+* Hebrew: {{tt+|he|הִשְׁקָה|tr=hishká}}
+* Hungarian: {{tt+|hu|öntöz}}, {{tt+|hu|locsol}}
+* Icelandic: {{tt|is|vökva}}
+* Ido: {{tt+|io|arozar}}
+* Indonesian: {{tt+|id|siram}}
+* Interlingua: {{tt|ia|aquar}}
+* Irish: {{tt|ga|uiscigh}}
+* Italian: {{tt+|it|annaffiare}}
+{{trans-mid}}
+* Japanese: {{tt|ja|[[水]][[を]][[やる]]|tr=みずをやる, mizu o yaru}}
+* Kurdish:
+*: Central Kurdish: {{tt+|ckb|ئاودان|tr=awdan}}
+*: Northern Kurdish: {{tt+|kmr|avdan}}
+* Latin: {{tt|la|irrigō}}
+* Latvian: {{tt|lv|laistīt}}
+* Macedonian: {{tt|mk|наводнува|tr=navódnuva|sc=Cyrl}}, {{tt|mk|полива|tr=póliva|sc=Cyrl}}, {{tt|mk|вади|tr=vádi|sc=Cyrl}}
+* Malay: {{t|ms|siram}}
+* Mansaka: {{t|msk|tobig}}
+* Norman: {{tt|nrf|arrouôser}}
+* Norwegian:
+*: Bokmål: {{tt+|nb|vanne}}
+* Occitan: {{t+|oc|asaigar}}
+* Polish: {{tt+|pl|podlewać|impf}}, {{tt+|pl|podlać|pf}}
+* Portuguese: {{tt+|pt|regar}}, {{tt+|pt|aguar}}
+* Romanian: {{tt+|ro|uda}}, {{tt+|ro|iriga}}
+* Russian: {{tt+|ru|полива́ть|impf}}, {{tt+|ru|поли́ть|pf}}
+* Serbo-Croatian:
+*: Roman: {{tt+|sh|zalevati}}, {{tt+|sh|zalijevati}}
+* Slovene: {{tt|sl|zalivati}}, {{tt|sl|zaliti}}
+* Spanish: {{tt+|es|regar}}, {{tt+|es|aguar}}
+* Swedish: {{tt+|sv|vattna}}, {{tt|sv|ge vatten}}, {{tt+|sv|vattna}}
+* Tagalog: {{tt|tl|magdilig}}
+* Telugu: {{tt|te|నీరుపోయుట|sc=Telu}}
+* Thai: {{tt+|th|รด}}
+* Turkish: {{tt+|tr|sulamak}}
+* Ukrainian: {{t|uk|поливати|impf|tr=polyvaty}}
+* Volapük: {{tt+|vo|vatön}}
+* Welsh: {{tt|cy|dyfrio}}, {{tt+|cy|dyfrhau}}
+* West Frisian: {{tt|fy|wetter jaan}}
+{{trans-bottom}}
+
+{{trans-top|to provide (animals) with water}}
+* Arabic: {{tt|ar|أَسْقَى}}, {{tt|ar|سَقَى}}
+* Armenian: {{tt|hy|ջուր տալ}}
+* Azerbaijani: {{tt+|az|sulamaq}}, {{tt|az|suvarmaq}}, {{t|az|[[su]] [[vermək]]}}
+* Bulgarian: {{t+|bg|поя}}
+* Catalan: {{tt+|ca|abeurar}}
+* Czech: {{tt|cs|napájet}}
+* Danish: {{tt+|da|vande}}
+* Dutch: {{tt|nl|water geven}}
+* Dzongkha: {{tt|dz|ཆུ}}
+* Esperanto: {{tt|eo|[[doni]] [[akvon]]}}
+* Estonian: {{tt|et|jootma}}
+* Finnish: {{tt+|fi|juottaa}}
+* French: {{tt+|fr|abreuver}}, {{tt+|fr|faire boire}}
+* Galician: {{tt+|gl|abeberar}}
+* German: {{tt+|de|tränken}}
+* Hebrew: {{tt+|he|הִשְׁקָה|tr=hishqá}}
+* Hungarian: {{tt+|hu|itat}}
+* Indonesian: {{tt|id|beri minum}}
+* Italian: {{tt+|it|abbeverare}}
+{{trans-mid}}
+* Japanese: {{tt|ja|[[水]][[を]][[やる]]|tr=みずをやる, mizu o yaru}}
+* Latvian: {{tt|lv|dzirdīt}}
+* Ndzwani Comorian: {{tt|wni|nosa|alt=hunosa}}
+* Norwegian:
+*: Bokmål: {{tt+|nb|vanne}}
+* Polish: {{tt+|pl|poić|impf}}, {{tt+|pl|napoić|pf}}
+* Portuguese: {{tt|pt|[[dar]] [[água]] [[a]]}}
+* Romanian: {{tt+|ro|adăpa}}
+* Russian: {{tt+|ru|пои́ть|impf}}, {{tt+|ru|напои́ть|pf}}
+* Serbo-Croatian:
+*: Roman: {{tt+|sh|pojiti}}, {{tt+|sh|napajati}}
+* Slovene: {{tt|sl|pojiti}}, {{tt|sl|napajati}}
+* Spanish: {{tt|es|[[dar]] [[agua]] a}}
+* Swedish: {{tt+|sv|vattna}}
+* Tagalog: {{tt|tl|magpainom}}, {{tt|tl|painumin}}
+* Telugu: {{tt|te|నీరుపెట్టుట|sc=Telu}}
+* Turkish: {{tt+|tr|su vermek}}
+{{trans-bottom}}
+
+{{trans-top|colloquial: to urinate}}
+* Armenian: {{tt|hy|չիշիկ անել}}
+* Bulgarian: {{t+|bg|пикая}}
+* Chichonyi-Chidzihana-Chikauma: {{tt|coh|ku kodzola}}
+* Danish: {{tt+|da|vande}}
+* Dutch: {{tt+|nl|wateren}}, {{tt+|nl|plassen}}
+* Finnish: {{tt+|fi|heittää}} {{tt+|fi|vesi|alt=vettä}}
+* German: {{tt|de|Harn lassen}}
+* Hebrew: {{tt+|he|הִשְׁתִּין|tr=hishtín|sc=Hebr}}
+* Indonesian: {{tt+|id|kencing}}, {{tt+|id|buang air kecil}}
+* Japanese: {{tt+|ja|おしっこ|alt=おしっこする|tr=oshikko suru}}, {{tt+|ja|小便|alt=小便する|tr=shōben suru}}
+* Latin: {{tt|la|mingo}}
+{{trans-mid}}
+* Norwegian: {{tt+|no|tisse}}
+* Portuguese: {{tt+|pt|mijar}}
+* Russian: {{tt+|ru|пи́сать|impf|sc=Cyrl}}, {{tt+|ru|попи́сать|pf|sc=Cyrl}}
+* Spanish: {{tt|es|hacer agua}}
+* Swedish: {{tt+|sv|kasta vatten}}
+* Telugu: {{tt+|te|మూత్రవిసర్జన|sc=Telu}}
+* Turkish: {{tt+|tr|işemek}}, {{tt+|tr|çiş yapmak}}
+{{trans-bottom}}
+
+{{trans-top|dilute}}
+* Bulgarian: {{t+|bg|разреждам}}
+* Danish: {{tt|da|spæde ud}}
+* Finnish: {{tt+|fi|laimentaa}}
+* French: {{tt+|fr|mouiller}} (literally, to wet)
+* Hungarian: {{t+|hu|hígít}}, {{t|hu|vizez}}
+{{trans-mid}}
+* Japanese: {{tt|ja|[[水]][[で]][[割る]]|tr=mizu de waru}}, {{tt|ja|[[水]][[で]][[薄める]]|tr=mizu de usumeru}}
+* Russian: {{tt+|ru|разбавля́ть|impf|sc=Cyrl}}, {{tt+|ru|разба́вить|pf|sc=Cyrl}}
+* Spanish: {{t+|es|aguar}}
+* Swedish: {{tt|sv|späda ut}}
+* Tagalog: {{tt|tl|magbanto}}, {{tt+|tl|bantuan}}
+{{trans-bottom}}
+
+{{trans-top|to fill with or secrete water}}
+* Armenian: {{qualifier|eyes}} {{tt|hy|արտասվակալել}}
+* Danish: {{tt|da|fælde tårer}}, {{tt+|da|græde}}
+* Dutch: {{tt+|nl|wateren}}
+* Finnish: {{tt+|fi|vuotaa}}, {{tt+|fi|valua}}, {{tt+|fi|kastua}}, {{tt+|fi|kostua}}
+* French: {{tt+|fr|pleurer}}
+* German: {{tt+|de|tränen}}
+* Hungarian: {{tt+|hu|könnyezik}} {{qualifier|eyes}}, {{tt+|hu|nyáladzik}} {{qualifier|mouth}}
+* Indonesian: {{tt+|id|menangis}}
+* Japanese: {{tt+|ja|濡れる|tr=nureru}} {{qualifier|sexual: to get wet}}, {{tt|ja|[[分泌液]][[を]][[出す]]|tr=bunpitsueki o dasu}} {{qualifier|clinical: to secrete a liquid}}, {{tt|ja|[[水]][[を]][[積み込む]]|tr=mizu o tsumikomu}} {{qualifier|to take on (drinking) water, as a ship in resupply}}
+{{trans-mid}}
+* Maori: {{tt|mi|pītoritoriwai}} {{qualifier|of the eyes due to irritation such as dryness}}, {{tt+|mi|koe}} {{qualifier|of the mouth}}, {{tt|mi|matatoua}} {{qualifier|Of the eyes}}, {{tt|mi|toriwai}} {{qualifier|of the eyes}}
+* Norwegian: {{tt+|no|gråte}}, {{tt|no|felle tårer}}
+* Polish: {{qualifier|eyes}} {{tt+|pl|łzawić}}
+* Portuguese: {{tt|pt|[[encher]] [[de]] [[água]]}}
+* Tagalog: {{tt|tl|magpaluha}}, {{tt|tl|magluha}}, {{tt|tl|lumuha}}, {{tt|tl|mapaluha}}, {{tt|tl|paluhain}} {{qualifier|eyes}}, {{tt|tl|magtubig}}, {{tt|tl|magkatubig}} {{qualifier|general}}, {{tt|tl|maglaway}}, {{tt|tl|papaglawayin}} {{qualifier|mouth}}
+* Telugu: {{tt|te|పవిత్రజలము|sc=Telu}}
+* Turkish: {{tt+|tr|sulanmak}}, {{tt+|tr|sulandırmak}}
+* Ukrainian: {{qualifier|очі}} {{tt|uk|сльози́тися}}
+}}<!-- close {{multitrans}} -->
+{{trans-bottom}}
+
+<!--Remove this section once all of the translations below have been moved into the tables above.-->
+{{checktrans-top}}
+* Breton: {{t+check|br|dourañ}}
+* Guaraní: {{t-check|gn|mbo'y}}
+* Hausa: {{t-check|ha|zamzam}}
+* Interlingua: {{t-check|ia|aquar}}, {{t-check|ia|rigar}}
+* Lithuanian: {{t-check|lt|laistyti}}
+* Tupinambá: {{t-check|tpn|mbo'y}}
+{{trans-bottom}}
+
+===Further reading===
+* {{R:Century 1911}}
+* {{R:Webster 1913}}
+
+===Anagrams===
+* {{anagrams|en|a=aertw|Ewart|tawer}}
+
+[[Category:en:Water]]
+
+----
+
+==Afrikaans==
+{{wikipedia|lang=af}}
+
+===Etymology===
+From {{inh|af|nl|water}}, from {{inh|af|dum|wāter}}, from {{inh|af|odt|watar}}, from {{inh|af|gmw-pro|*watar}}, from {{inh|af|gem-pro|*watōr}}, from {{inh|af|ine-pro|*wódr̥}}.
+
+===Pronunciation===
+* {{IPA|af|/ˈvɑːtər/}}
+* {{audio|af|LL-Q14196 (afr)-Oesjaar-water.wav|Audio}}
+
+===Noun===
+{{af-noun|waters}}
+
+# {{l|en|water}}
+# any artificial fluid similar to water
+# {{lb|af|colloquial}} [[urine]]
+# any body of water, such as a river or a lake
+# a [[disease]] where water is accumulated; [[hydrops]]
+# {{lb|af|in the plural}} a large quantity of water; [[inundation]]
+
+===Verb===
+{{af-verb}}
+
+# to [[urinate]]
+# to [[secrete]] [[liquid]]
+
+===Derived terms===
+* {{l|af|waterlemoen}}
+* {{l|af|ontwater}}
+
+===References===
+* Jan Kromhout, ''Afrikaans-English, English-Afrikaans Dictionary'' (2001)
+
+----
+
+==Dutch==
+{{wikipedia|lang=nl}}
+
+===Pronunciation===
+* {{IPA|nl|/ˈʋaːtər/}}
+* {{audio|nl|Nl-water (Belgium).ogg|audio (Belgium, the first one)}}
+* {{audio|nl|Nl-water (Netherlands).ogg|audio (Netherlands)}}
+* {{rhymes|nl|aːtər|s=2}}
+* {{hyphenation|nl|wa|ter}}
+
+===Etymology 1===
+{{root|nl|ine-pro|*wed-}}
+From {{inh|nl|dum|wāter}}, from {{inh|nl|odt|watar}}, from {{inh|nl|gmw-pro|*watar}}, from {{inh|nl|gem-pro|*watōr}}, from {{inh|nl|ine-pro|*wódr̥}}.
+
+====Noun====
+{{nl-noun|n|-s|pl2=-@en|watertje}}
+
+# {{l|en|water}} {{gloss|H<sub>2</sub>O}}
+#: {{usex|nl|Het '''water''' kookte.|The '''water''' boiled.}}
+# body of water {{gloss|such as a [[lake]], [[ditch]] or [[stream]]}}
+# [[bodily]] [[fluid]] {{gloss|especially [[amniotic fluid]]}}
+
+=====Derived terms=====
+{{der4|nl|badwater|bronwater|chloorwater|drinkwater|grondwater|ijswater|in het water vallen|koningswater|leidingwater|mineraalwater|regenwater|reukwater|rivierwater|rozenwater|slootwater|smeltwater|spawater|suikerwater|theewater|vaarwater|vuurwater|waterbouwkunde|waterdier|waterdrager|wateren|waterfiets|watergeus|waterhoen|waterhond|waterhoos|waterig|waterijs|waterjuffer|waterkanon|waterkering|waterkoker|waterleiding|waterlobelia|waterman|watermeloen|watermolen|water naar de zee dragen|waterpas|waterplaats|waterplant|waterpokken|waterpolo|waterput|waterrad|waterral|waterrat|waterschap|waterschout|waterschouw|waterslang|watersnood|watersport|waterspuwer|waterstaat|waterstand|waterstof|watertanden|watertoren|watertrappelen|waterval|waterverf|watervlakte|watervliegtuig|watervogel|watervrees|waterzooi|wijwater|woelwater|zeewater|zwartwater|zwemwater}}
+
+=====Descendants=====
+* {{desc|af|water}}
+* {{desc|jvd|water}}
+* {{desc|dcr|watu|water|water|waeter}}
+* {{desc|pey|watter}}
+* {{desc|skw|water}}
+* {{desc|si|වතුර|bor=1}}
+* {{desc|srn|watra|bor=1|unc=1}}
+** {{desc|djk|wataa|bor=1}}
+** {{desc|srm|wáta|bor=1}}
+
+===Etymology 2===
+{{nonlemma}}
+
+====Verb====
+{{head|nl|verb form}}
+
+# {{nl-verb form of|p=1|n=sg|t=pres|m=ind|wateren}}
+# {{nl-verb form of|m=imp|wateren}}
+
+===Further reading===
+* {{R:Van Dale online}}
+
+===Anagrams===
+* {{l|nl|tarwe}}
+
+[[Category:nl:Water]]
+
+----
+
+==Dutch Low Saxon==
+
+===Alternative forms===
+* {{l|nds-nl|wotter}}, {{l|nds-nl|woater}}, {{l|nds-nl|waoter}}
+
+===Etymology===
+From {{inh|nds-nl|osx|watar}}.
+
+===Noun===
+{{head|nds-nl|noun}}
+
+# {{lb|nds-nl|Drents|Twents}} {{l|en|water}}
+
+===See also===
+* {{l|nds|Water}}
+
+----
+
+==French==
+
+===Etymology===
+{{ellipsis|fr|water-closet}}, borrowed from {{bor|fr|en|water closet}}.
+
+===Pronunciation===
+* {{fr-IPA|watère}}
+
+===Noun===
+{{fr-noun|m}}
+
+# [[toilet]], [[bathroom]]
+# {{ellipsis of|fr|water-closet}}
+
+====Synonyms====
+* {{l|fr|toilettes}}
+* {{l|fr|toilette}} {{q|Belgium}}
+* {{l|fr|waters}}
+* {{l|fr|WC}}
+
+====Derived terms====
+* {{l|fr|waters}}
+
+===Further reading===
+* {{R:TLFi}}
+
+----
+
+==Italian==
+
+===Etymology===
+Shortened form of {{der|it|en|water closet}} {{gloss|W.C.}}
+
+===Pronunciation===
+{{it-pr|vàter<ref:{{R:it:DiPI}}>}}
+
+===Noun===
+{{it-noun|m|#}}
+
+# [[toilet bowl]]
+# {{lb|it|colloquial}} [[water closet]], [[toilet]]
+
+===References===
+<references />
+
+----
+
+==Limburgish==
+{{wikipedia|lang=li}}
+
+===Etymology===
+From {{inh|li|dum|wāter}}, from {{inh|li|odt|watar}}, from {{inh|li|gmw-pro|*watar}}, from {{inh|li|gem-pro|*watōr}}, from {{inh|li|ine-pro|*wódr̥}}.
+
+===Noun===
+{{li-noun|g=n}}
+
+# {{l|en|water}}
+# body of water
+
+====Inflection====
+{{li-conj
+|water
+|watere
+|waeterke
+|waeterkes
+|waters
+|watere
+|waeterkes
+|waeterkes
+|wateves
+|watevese
+|waeterke
+|waeterkes
+|watevem
+|?
+|?
+|?
+|water
+|watere
+|?
+|?
+}}
+* Plural and diminutive only used for the meaning ''body of water''.
+
+====Derived terms====
+* {{l|li|móndjwater}}
+
+===References===
+* Stefaan Top, ''Limburgs sagenboek'' (2004), page 45
+
+----
+
+==Middle Dutch==
+
+===Etymology===
+From {{inh|dum|odt|watar}}.
+
+===Pronunciation===
+* {{IPA|dum|/ˈwaːtər/}}
+
+===Noun===
+{{dum-noun|head=wāter|n}}
+
+# {{l|en|water}}
+
+====Inflection====
+{{rfinfl|dum|noun}}
+
+====Descendants====
+* {{desctree|nl|water}}
+* {{desc|li|water}}
+* {{desc|vls|woater}}
+
+===Further reading===
+* {{R:VMNW|ID54603}}
+* {{R:MNW|70757}}
+
+{{topics|dum|Liquids}}
+
+----
+
+==Middle English==
+
+===Alternative forms===
+* {{alter|enm|watere|watir|waterre}}
+
+===Etymology===
+From {{inh|enm|ang|wæter}}, from {{inh|enm|gmw-pro|*watar}}, from {{inh|enm|gem-pro|*watōr}}.
+
+===Pronunciation===
+* {{IPA|enm|/ˈwatər/|/ˈwaːtər/}}
+
+===Noun===
+{{enm-noun|pl=wateres}}
+
+# {{l|en|water}} {{gloss|liquid H<sub>2</sub>O}}
+#* {{quote-book|enm|year=c. 1190|author=Layamon|title=Brut|edition=MS. Cotton Caligula A ix|passage=al ſwa great ſwa a beam:<br>þe he leide in ane walle ſtream.<br>Þe ilke makeð þat '''water''' hot:<br>& þan folc halwende.}}
+# {{l|en|water vapour}}, [[condensation]]
+# [[lake]], [[pond]], [[ocean]], [[canal]], body of water
+# water source, [[spring]], [[well]], [[fount]]
+# [[solution]], liquid mixture
+
+====Quotations====
+* {{seeCites|enm}}
+
+====Derived terms====
+* {{l|enm|waterlees}}
+
+====Descendants====
+* {{desc|en|water}} {{see desc}}
+* {{desc|sco|watter}}
+* {{desc|yol|waudher|alts=1}}
+
+====References====
+* {{R:MED Online|entry=wā̆ter |pos=n |id=MED51881 |accessdate=2018-03-20}}
+
+[[Category:enm:Beverages]]
+[[Category:enm:Water]]
+
+----
+
+==Middle Low German==
+
+===Etymology===
+From {{inh|gml|osx|watar}}.
+
+===Pronunciation===
+* {{a|originally}} {{IPA|gml|/ˈwaːtər/}}
+
+===Noun===
+{{head|gml|noun|g=n|head=wāter}}
+
+# {{l|en|water}}
+#* {{quote-book|gml|year=1537|author=Jürgen Richolff the Younger|title=Datt högeste unde öldeste water recht|section=xxviii|passage=Eyn {{l|gml|schip}} effte twe effte meer liggen in einer hauen dar {{l|gml|kleine|kleyn}} '''water''' is<br>vnde plecht dröge {{l|gml|wēsen|tho synde}}<br>also dat dat eyne schip hart by dem andern tho liggende kumpt {{...}}|translation=A ship or two or more lie in a port with little water, which tends to be dry, so that one the ship comes to lie close by the other {{...}}}}
+
+====Declension====
+{{gml-decl-noun|wāter|wāter|wāteres|wātere|wāter|wāter|wātere|wāteren}}
+
+====Descendants====
+* {{desc|nds-de|Water}}
+
+----
+
+==Occitan==
+
+===Etymology===
+Shortened form of {{bor|oc|en|water closet}}.
+
+===Noun===
+{{head|oc|noun|g=m}}
+
+# {{lb|oc|colloquial}} [[water closet]], [[toilet]], [[rest room]]
