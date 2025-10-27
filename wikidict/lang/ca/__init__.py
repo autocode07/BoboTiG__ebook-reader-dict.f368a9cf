@@ -127,10 +127,8 @@ Fitxers disponibles:
 wiktionary = "Viccionari (ɔ) {year}"
 
 
-def find_genders(
-    code: str,
-    pattern: Pattern[str] = re.compile(r"{ca-\w+\|([fm]+)"),
-) -> List[str]:
+def find_genders(code: str, pattern: Pattern[str]=re.compile(
+    '{ca-\\w+\\|([fm]+)')) ->List[str]:
     """
     >>> find_genders("")
     []
